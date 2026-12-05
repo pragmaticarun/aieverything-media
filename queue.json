@@ -8,7 +8,13 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/r1-ask-me-first/reel.mp4"
     ],
     "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/r1-ask-me-first/cover.jpg",
-    "status": "pending_approval"
+    "status": "approved",
+    "approved": "Approved by Arun in chat on 2026-12-06 (\"approve week 1\")",
+    "media_pages": [
+      "https://pragmaticarun.github.io/aieverything-media/2026-w50/r1-ask-me-first/reel.mp4"
+    ],
+    "thumb_offset_ms": 1500,
+    "is_ai_generated": false
   },
   {
     "slot": "2026-12-08T19:30:00+05:30",
@@ -24,7 +30,9 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/c1-prompt-formulas/06.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/c1-prompt-formulas/07.jpg"
     ],
-    "status": "pending_approval"
+    "status": "approved",
+    "approved": "Approved by Arun in chat on 2026-12-06 (\"approve week 1\")",
+    "is_ai_generated": false
   },
   {
     "slot": "2026-12-09T19:30:00+05:30",
@@ -35,7 +43,13 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/r3-never-tell-ai/reel.mp4"
     ],
     "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/r3-never-tell-ai/cover.jpg",
-    "status": "pending_approval"
+    "status": "approved",
+    "approved": "Approved by Arun in chat on 2026-12-06 (\"approve week 1\")",
+    "media_pages": [
+      "https://pragmaticarun.github.io/aieverything-media/2026-w50/r3-never-tell-ai/reel.mp4"
+    ],
+    "thumb_offset_ms": 1500,
+    "is_ai_generated": false
   },
   {
     "slot": "2026-12-10T19:30:00+05:30",
@@ -51,7 +65,9 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/c4-ai-mistakes/06.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/c4-ai-mistakes/07.jpg"
     ],
-    "status": "pending_approval"
+    "status": "approved",
+    "approved": "Approved by Arun in chat on 2026-12-06 (\"approve week 1\")",
+    "is_ai_generated": false
   },
   {
     "slot": "2026-12-11T19:30:00+05:30",
@@ -62,7 +78,13 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/r2-decode-letters/reel.mp4"
     ],
     "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/r2-decode-letters/cover.jpg",
-    "status": "pending_approval"
+    "status": "approved",
+    "approved": "Approved by Arun in chat on 2026-12-06 (\"approve week 1\")",
+    "media_pages": [
+      "https://pragmaticarun.github.io/aieverything-media/2026-w50/r2-decode-letters/reel.mp4"
+    ],
+    "thumb_offset_ms": 1500,
+    "is_ai_generated": false
   },
   {
     "slot": "2026-12-12T19:30:00+05:30",
@@ -80,7 +102,9 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/c2-everyday-uses/08.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/c2-everyday-uses/09.jpg"
     ],
-    "status": "pending_approval"
+    "status": "approved",
+    "approved": "Approved by Arun in chat on 2026-12-06 (\"approve week 1\")",
+    "is_ai_generated": false
   },
   {
     "slot": "2026-12-13T19:30:00+05:30",
@@ -96,6 +120,8 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/c3-free-tools/06.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/c3-free-tools/07.jpg"
     ],
-    "status": "pending_approval"
+    "status": "approved",
+    "approved": "Approved by Arun in chat on 2026-12-06 (\"approve week 1\")",
+    "is_ai_generated": false
   }
 ]

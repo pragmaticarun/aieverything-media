@@ -1,0 +1,149 @@
+[
+  {
+    "id": "r1-ask-me-first",
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.6,
+        "title": "Your AI answers are <em>bad.</em>",
+        "sub": "Here's the 5-second fix."
+      },
+      {
+        "type": "chat",
+        "dur": 4.6,
+        "label": "❌ What most people type",
+        "bad": true,
+        "user": "Plan a birthday party",
+        "ai": [
+          "Sure! Here's a party plan:",
+          "• Balloons and decorations",
+          "• Cake and snacks",
+          "• Music and games"
+        ],
+        "note": "Generic. Could be for anyone."
+      },
+      {
+        "type": "big",
+        "dur": 2.2,
+        "title": "Add <em>one line:</em>"
+      },
+      {
+        "type": "chat",
+        "dur": 5.6,
+        "label": "✅ Try this instead",
+        "user": "Plan a birthday party. Ask me 3 questions first.",
+        "ai": [
+          "Happy to! Quick questions:",
+          "1. Who's it for, and how old?",
+          "2. What's your budget?",
+          "3. At home or outside?"
+        ],
+        "note": "Now it plans for YOUR party."
+      },
+      {
+        "type": "big",
+        "dur": 3.0,
+        "title": "Answer them →<br>get a plan made <em>for you.</em>",
+        "sub": "Works in ChatGPT, Gemini, Claude…"
+      },
+      {
+        "type": "cta",
+        "dur": 3.0,
+        "title": "One practical AI tip <em>every day.</em>"
+      }
+    ]
+  },
+  {
+    "id": "r2-decode-letters",
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.6,
+        "title": "Got a <em>confusing</em> 3-page letter?",
+        "sub": "Let AI read it for you."
+      },
+      {
+        "type": "step",
+        "dur": 3.0,
+        "n": "1",
+        "title": "Remove your personal details",
+        "sub": "Name, address, account numbers."
+      },
+      {
+        "type": "step",
+        "dur": 2.6,
+        "n": "2",
+        "title": "Paste it into any AI chatbot",
+        "sub": "ChatGPT, Gemini, Claude…"
+      },
+      {
+        "type": "chat",
+        "dur": 6.0,
+        "label": "Then ask this",
+        "user": "Explain this like I'm 12. What do I need to do, and by when?",
+        "ai": [
+          "Short version:",
+          "• You owe ₹2,400",
+          "• Pay by 20 January",
+          "• Late fee after that: ₹200"
+        ],
+        "note": "Example answer"
+      },
+      {
+        "type": "step",
+        "dur": 3.2,
+        "n": "3",
+        "title": "Double-check dates and amounts",
+        "sub": "AI can make mistakes. The letter is the final word."
+      },
+      {
+        "type": "cta",
+        "dur": 3.0,
+        "title": "Save this for your <em>next bill.</em>"
+      }
+    ]
+  },
+  {
+    "id": "r3-never-tell-ai",
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.8,
+        "title": "3 things to <em>never</em> tell an AI chatbot",
+        "sub": "Most people get #2 wrong."
+      },
+      {
+        "type": "step",
+        "dur": 3.0,
+        "n": "1",
+        "title": "Passwords and OTPs",
+        "sub": "No AI tool needs them. Ever."
+      },
+      {
+        "type": "step",
+        "dur": 3.4,
+        "n": "2",
+        "title": "Bank, card or ID numbers",
+        "sub": "Card numbers, Aadhaar, PAN, passport. Keep them out."
+      },
+      {
+        "type": "step",
+        "dur": 3.4,
+        "n": "3",
+        "title": "Other people's private info",
+        "sub": "Their health, money or secrets aren't yours to share."
+      },
+      {
+        "type": "big",
+        "dur": 3.4,
+        "title": "Simple rule:",
+        "sub": "If you wouldn't post it publicly, don't paste it into a chatbot."
+      },
+      {
+        "type": "cta",
+        "dur": 3.0,
+        "title": "Share this with your <em>family group.</em>"
+      }
+    ]
+  }
+]
