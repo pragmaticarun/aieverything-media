@@ -8,13 +8,16 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/r1-ask-me-first/reel.mp4"
     ],
     "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/r1-ask-me-first/cover.jpg",
-    "status": "approved",
+    "status": "posted",
     "approved": "Approved by Arun in chat on 2026-12-06 (\"approve week 1\")",
     "media_pages": [
       "https://pragmaticarun.github.io/aieverything-media/2026-w50/r1-ask-me-first/reel.mp4"
     ],
     "thumb_offset_ms": 1500,
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "posted_at": "2026-12-07T19:20:27+05:30",
+    "media_id": "18353839768250152",
+    "permalink": "https://www.instagram.com/reel/DgpkzWPChSG/"
   },
   {
     "slot": "2026-12-08T19:30:00+05:30",
