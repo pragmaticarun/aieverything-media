@@ -49,13 +49,16 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/r3-never-tell-ai/reel.mp4"
     ],
     "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/r3-never-tell-ai/cover.jpg",
-    "status": "approved",
+    "status": "posted",
     "approved": "Approved by Arun in chat on 2026-12-06 (\"approve week 1\")",
     "media_pages": [
       "https://pragmaticarun.github.io/aieverything-media/2026-w50/r3-never-tell-ai/reel.mp4"
     ],
     "thumb_offset_ms": 1500,
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "posted_at": "2026-12-09T19:19:24+05:30",
+    "media_id": "18137532524491616",
+    "permalink": "https://www.instagram.com/reel/DguuQ-8hoDi/"
   },
   {
     "slot": "2026-12-10T19:30:00+05:30",
