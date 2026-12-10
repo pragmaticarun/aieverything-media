@@ -99,6 +99,70 @@
     "is_ai_generated": false
   },
   {
+    "slot": "2026-12-12T10:00:00+05:30",
+    "id": "p0-agentic-cover",
+    "kind": "image",
+    "series": "agentic-ai-pillars",
+    "caption": "A chatbot answers. An AI agent gets it done. 🤖\n\n“Agentic AI” is everywhere right now. This weekend we’re breaking it down into 8 pillars, one post at a time, using one everyday task: planning Mom’s birthday dinner.\n\nFollow @aieverything2027 so you catch the whole series, and save this post to come back to.\n\n#AgenticAI #AIAgents #ArtificialIntelligence #AIForEveryone #AITools #LearnAI #TechExplained #AIEverything",
+    "fb_caption": "Everyone’s talking about “agentic AI”, but what is it, really?\n\nSimple version: a chatbot gives you answers, an AI agent gets the job done for you. This weekend we’re breaking it into 8 pillars, one post at a time, using one everyday example: planning Mom’s birthday dinner.\n\nHad you heard the term “AI agent” before this? Yes or no? 👇\n\n#AgenticAI #AIAgents",
+    "alt_text": "Slide: Agentic AI in 8 pillars. A chatbot answers; an agent gets it done. Asked to plan Mom's birthday dinner this Saturday, a chatbot says 'Here are 5 restaurants you could try', while an AI agent says 'Booked a table for 6 at 7:30 PM, ordered the cake and invited the family.'",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/agentic-pillars/00-cover.jpg"
+    ],
+    "status": "scheduled",
+    "publish_by": "its own one-off scheduled task at the slot time (not the daily 7:17 PM task)",
+    "approved": "Approved by Arun in chat on 2026-12-10 (\"Post them all over the weekend and schedule it accordingly for maximum reach\")",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-12T12:30:00+05:30",
+    "id": "p1-autonomy",
+    "kind": "image",
+    "series": "agentic-ai-pillars",
+    "caption": "Pillar 1 of agentic AI: Autonomy 🎯\n\nWith a chatbot, you ask one question at a time. With an agent, you hand over the outcome (“Plan Mom’s birthday dinner this Saturday”) and it works out the steps on its own.\n\nFollow @aieverything2027 for the other 7 pillars.\n\n#AgenticAI #AIAgents #AIForEveryone #LearnAI #AIEverything",
+    "fb_caption": "Pillar 1 of agentic AI: Autonomy.\n\nYou don’t give an AI agent a to-do list. You give it the outcome you want, and it figures out the how.\n\nWhat’s one task you’d love to hand over like this?",
+    "alt_text": "Pillar 1 of agentic AI, Autonomy: you set the goal, it finds the way. An agent works toward a goal on its own, deciding the steps and continuing until the job is done. Example: you type one line, 'Plan Mom's birthday dinner this Saturday', and the agent takes it from there.",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/agentic-pillars/01-autonomy.jpg"
+    ],
+    "status": "scheduled",
+    "publish_by": "its own one-off scheduled task at the slot time (not the daily 7:17 PM task)",
+    "approved": "Approved by Arun in chat on 2026-12-10 (\"Post them all over the weekend and schedule it accordingly for maximum reach\")",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-12T15:30:00+05:30",
+    "id": "p2-perception",
+    "kind": "image",
+    "series": "agentic-ai-pillars",
+    "caption": "Pillar 2 of agentic AI: Perception 👀\n\nBefore an agent acts, it looks around: your messages, calendar, files, web pages, even photos. That’s how it learns your brother is only free after 7 and that Mom wants nothing too spicy.\n\n#AgenticAI #AIAgents #AIForEveryone #LearnAI #AIEverything",
+    "fb_caption": "Pillar 2 of agentic AI: Perception.\n\nAn agent can’t help if it can’t see what’s going on, so it reads your calendar, messages and documents first.\n\nWould you give an AI access to your calendar? Yes or no?",
+    "alt_text": "Pillar 2 of agentic AI, Perception: it reads the world around it, taking in messages, calendars, files, web pages and photos. Example: it sees on the family calendar that your brother is free only after 7 PM, and spots Mom's note: 'nothing too spicy'.",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/agentic-pillars/02-perception.jpg"
+    ],
+    "status": "scheduled",
+    "publish_by": "its own one-off scheduled task at the slot time (not the daily 7:17 PM task)",
+    "approved": "Approved by Arun in chat on 2026-12-10 (\"Post them all over the weekend and schedule it accordingly for maximum reach\")",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-12T17:30:00+05:30",
+    "id": "p3-planning",
+    "kind": "image",
+    "series": "agentic-ai-pillars",
+    "caption": "Pillar 3 of agentic AI: Planning 🗺️\n\n“Plan a birthday dinner” is one goal but five jobs. A good agent splits big goals into small steps and puts them in the right order before it starts.\n\n#AgenticAI #AIAgents #AIForEveryone #LearnAI #AIEverything",
+    "fb_caption": "Pillar 3 of agentic AI: Planning.\n\nBig goal → small steps → right order. That’s a big part of what separates an agent from a chatbot.\n\nHow do you plan your own week: lists, apps, or pure chaos? 😄",
+    "alt_text": "Pillar 3 of agentic AI, Planning: big goal in, small steps out. The agent breaks a goal into smaller tasks in the right order. Example steps: 1 find a free time, 2 shortlist places, 3 book a table, 4 order the cake, 5 send the invites.",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/agentic-pillars/03-planning.jpg"
+    ],
+    "status": "scheduled",
+    "publish_by": "its own one-off scheduled task at the slot time (not the daily 7:17 PM task)",
+    "approved": "Approved by Arun in chat on 2026-12-10 (\"Post them all over the weekend and schedule it accordingly for maximum reach\")",
+    "is_ai_generated": false
+  },
+  {
     "slot": "2026-12-12T19:30:00+05:30",
     "id": "c2-everyday-uses",
     "kind": "carousel",
@@ -119,6 +183,86 @@
     "is_ai_generated": false
   },
   {
+    "slot": "2026-12-12T21:00:00+05:30",
+    "id": "p4-tool-use",
+    "kind": "image",
+    "series": "agentic-ai-pillars",
+    "caption": "Pillar 4 of agentic AI: Tool use 🛠️\n\nThis is where talk turns into action. Agents use apps, websites, search, email and payments to actually book the table, order the cake and send the invites, not just tell you how.\n\n#AgenticAI #AIAgents #AITools #AIForEveryone #AIEverything",
+    "fb_caption": "Pillar 4 of agentic AI: Tool use.\n\nA chatbot tells you how to book a table. An agent opens the booking app and books it.\n\nWhich everyday task would you trust an agent with first?",
+    "alt_text": "Pillar 4 of agentic AI, Tool use: where talk turns into action. Agents use apps, websites, search, email and payments to do things, not just suggest them. Example: it searches reviews, books a table for 6 at 7:30 PM, orders the cake and adds the dinner to everyone's calendar.",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/agentic-pillars/04-tool-use.jpg"
+    ],
+    "status": "scheduled",
+    "publish_by": "its own one-off scheduled task at the slot time (not the daily 7:17 PM task)",
+    "approved": "Approved by Arun in chat on 2026-12-10 (\"Post them all over the weekend and schedule it accordingly for maximum reach\")",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-13T10:00:00+05:30",
+    "id": "p5-memory",
+    "kind": "image",
+    "series": "agentic-ai-pillars",
+    "caption": "Pillar 5 of agentic AI: Memory 🧠\n\nShort-term memory keeps track of the task at hand. Long-term memory keeps what it has learned about you, like Mom being vegetarian and loving rasmalai.\n\n#AgenticAI #AIAgents #AIForEveryone #LearnAI #AIEverything",
+    "fb_caption": "Pillar 5 of agentic AI: Memory.\n\nThe best help comes from someone who remembers your preferences. Agents work the same way, so you don’t have to repeat yourself.\n\nWhat would you want an AI to always remember about you?",
+    "alt_text": "Pillar 5 of agentic AI, Memory: it remembers what matters. Short-term memory tracks the task in progress; long-term memory keeps what it learned about you. Example: it remembers Mom is vegetarian and loves rasmalai, so it shortlists veg-friendly places and picks a rasmalai cake.",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/agentic-pillars/05-memory.jpg"
+    ],
+    "status": "scheduled",
+    "publish_by": "its own one-off scheduled task at the slot time (not the daily 7:17 PM task)",
+    "approved": "Approved by Arun in chat on 2026-12-10 (\"Post them all over the weekend and schedule it accordingly for maximum reach\")",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-13T12:30:00+05:30",
+    "id": "p6-reflection",
+    "kind": "image",
+    "series": "agentic-ai-pillars",
+    "caption": "Pillar 6 of agentic AI: Reflection 🔁\n\nThings go wrong. The restaurant is full. A good agent notices, fixes it, and double-checks the new plan still works, instead of giving up or pretending it’s done.\n\n#AgenticAI #AIAgents #AIForEveryone #LearnAI #AIEverything",
+    "fb_caption": "Pillar 6 of agentic AI: Reflection.\n\nAgents check their own work. When plan A fails, they notice, switch to plan B, then double-check it.\n\nHonestly, a skill a lot of us humans could use too 😅",
+    "alt_text": "Pillar 6 of agentic AI, Reflection: it checks its own work, notices when something goes wrong, and fixes it. Example: the first restaurant is full, so it picks the next-best place and re-checks that everyone can still make 7:30 PM.",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/agentic-pillars/06-reflection.jpg"
+    ],
+    "status": "scheduled",
+    "publish_by": "its own one-off scheduled task at the slot time (not the daily 7:17 PM task)",
+    "approved": "Approved by Arun in chat on 2026-12-10 (\"Post them all over the weekend and schedule it accordingly for maximum reach\")",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-13T15:30:00+05:30",
+    "id": "p7-collaboration",
+    "kind": "image",
+    "series": "agentic-ai-pillars",
+    "caption": "Pillar 7 of agentic AI: Collaboration 🤝\n\nFor bigger jobs, one agent isn’t enough. A lead agent hands work to specialists (one researches, one books, one writes) and pulls it all together, like a small team.\n\n#AgenticAI #MultiAgent #AIAgents #AIForEveryone #AIEverything",
+    "fb_caption": "Pillar 7 of agentic AI: Collaboration.\n\nSome AI systems are now teams of agents, each with its own job, coordinated by a lead agent. Think of it as a tiny AI office.\n\nDoes that sound exciting or a little scary to you?",
+    "alt_text": "Pillar 7 of agentic AI, Collaboration: agents work as a team. Specialist agents split a big job and a lead agent combines the results. Example: one agent finds restaurants, one books the table, one writes the invite, and a lead agent coordinates them.",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/agentic-pillars/07-collaboration.jpg"
+    ],
+    "status": "scheduled",
+    "publish_by": "its own one-off scheduled task at the slot time (not the daily 7:17 PM task)",
+    "approved": "Approved by Arun in chat on 2026-12-10 (\"Post them all over the weekend and schedule it accordingly for maximum reach\")",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-13T17:30:00+05:30",
+    "id": "p8-guardrails",
+    "kind": "image",
+    "series": "agentic-ai-pillars",
+    "caption": "Pillar 8 of agentic AI: Guardrails 🛡️\n\nThe most important one. Good agents have limits on what they can access, how much they can spend, and when they must ask you first. You stay in charge.\n\n#AgenticAI #AISafety #AIAgents #AIForEveryone #AIEverything",
+    "fb_caption": "Pillar 8 of agentic AI: Guardrails.\n\nAn agent shouldn’t spend your money or message people in your name without clear limits. The good ones pause and ask before anything risky.\n\nWhat’s one thing you’d never let an AI do without asking you first?",
+    "alt_text": "Pillar 8 of agentic AI, Guardrails: you stay in charge. Rules and limits on what the agent can access, how much it can spend, and when it must ask you first. Example: before paying for the cake it asks 'Confirm ₹1,200 payment?' and waits for you to tap Yes.",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/agentic-pillars/08-guardrails.jpg"
+    ],
+    "status": "scheduled",
+    "publish_by": "its own one-off scheduled task at the slot time (not the daily 7:17 PM task)",
+    "approved": "Approved by Arun in chat on 2026-12-10 (\"Post them all over the weekend and schedule it accordingly for maximum reach\")",
+    "is_ai_generated": false
+  },
+  {
     "slot": "2026-12-13T19:30:00+05:30",
     "id": "c3-free-tools",
     "kind": "carousel",
@@ -134,6 +278,22 @@
     ],
     "status": "approved",
     "approved": "Approved by Arun in chat on 2026-12-06 (\"approve week 1\")",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-13T21:00:00+05:30",
+    "id": "p9-agentic-cheat-sheet",
+    "kind": "image",
+    "series": "agentic-ai-pillars",
+    "caption": "All 8 pillars of agentic AI in one place 📌\n\nAutonomy → Perception → Planning → Tool use → Memory → Reflection → Collaboration → Guardrails\n\nSave this as your cheat sheet and share it with a friend who’s AI-curious.\n\n#AgenticAI #AIAgents #ArtificialIntelligence #AIForEveryone #LearnAI #AIEverything",
+    "fb_caption": "Your cheat sheet for agentic AI 📌\n\n8 pillars, one line each. Save it, share it, and tell us which pillar you want a deeper dive on next.",
+    "alt_text": "Cheat sheet, 8 pillars of agentic AI in one line each: Autonomy works toward your goal; Perception reads the world around it; Planning breaks goals into steps; Tool use takes real action; Memory remembers what matters; Reflection checks its own work; Collaboration teams up with other agents; Guardrails asks before risky moves.",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/agentic-pillars/09-cheat-sheet.jpg"
+    ],
+    "status": "scheduled",
+    "publish_by": "its own one-off scheduled task at the slot time (not the daily 7:17 PM task)",
+    "approved": "Approved by Arun in chat on 2026-12-10 (\"Post them all over the weekend and schedule it accordingly for maximum reach\")",
     "is_ai_generated": false
   }
 ]

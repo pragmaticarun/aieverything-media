@@ -7,3 +7,5 @@
 ## queue.json statuses
 `pending_approval` → `approved` (only Arun can approve, in chat) → `posted` / `failed`.
 The daily posting task publishes only `approved` items whose slot date is today (IST).
+
+`scheduled`: approved by Arun for an exact date and time (`slot`). Each one is published by its own one-off scheduled task at that time, to Instagram and (if connected) the Facebook Page using `fb_caption`. The daily posting task never publishes these.
