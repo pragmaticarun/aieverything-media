@@ -74,9 +74,12 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/c4-ai-mistakes/06.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/c4-ai-mistakes/07.jpg"
     ],
-    "status": "approved",
+    "status": "posted",
     "approved": "Approved by Arun in chat on 2026-12-06 (\"approve week 1\")",
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "posted_at": "2026-12-10T19:19:59+05:30",
+    "media_id": "18114039850919864",
+    "permalink": "https://www.instagram.com/p/DgxTK8Miv8S/"
   },
   {
     "slot": "2026-12-11T19:30:00+05:30",
