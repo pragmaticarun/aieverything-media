@@ -90,13 +90,16 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/r2-decode-letters/reel.mp4"
     ],
     "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/r2-decode-letters/cover.jpg",
-    "status": "approved",
+    "status": "posted",
     "approved": "Approved by Arun in chat on 2026-12-06 (\"approve week 1\")",
     "media_pages": [
       "https://pragmaticarun.github.io/aieverything-media/2026-w50/r2-decode-letters/reel.mp4"
     ],
     "thumb_offset_ms": 1500,
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "posted_at": "2026-12-11T19:22:13+05:30",
+    "media_id": "18104222963541831",
+    "permalink": "https://www.instagram.com/reel/Dgz4L7UpC_A/"
   },
   {
     "slot": "2026-12-12T10:00:00+05:30",
