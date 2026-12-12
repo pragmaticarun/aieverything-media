@@ -3,6 +3,8 @@
 - `scripts/render_carousels.py` renders `content/carousels.json` to 1080x1350 JPEG slides (Playwright + Pillow).
 - `scripts/render_reels.py` renders `content/reels.json` to 1080x1920 30fps MP4 Reels with an original synthesized music bed (Playwright + ffmpeg + numpy).
 - Run from a folder containing `content/`, `scripts/`; output goes to `out/`.
+- Reel `hook` scenes accept optional `"tag"` (pill above the title, visible from frame 0) and `"tag_bad": true` (red pill). Reel covers are the frame at 1.5s.
+- `content/weekNN.json` holds each week's slots and captions.
 
 ## queue.json statuses
 `pending_approval` → `approved` (only Arun can approve, in chat) → `posted` / `failed`.

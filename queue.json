@@ -302,5 +302,128 @@
     "publish_by": "its own one-off scheduled task at the slot time (not the daily 7:17 PM task)",
     "approved": "Approved by Arun in chat on 2026-12-10 (\"Post them all over the weekend and schedule it accordingly for maximum reach\")",
     "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-14T19:30:00+05:30",
+    "id": "c5-awkward-messages",
+    "kind": "carousel",
+    "caption": "That message you've been avoiding for 3 days? Let AI write the first draft. 😮‍💨\n\n6 awkward messages, with a copy-paste prompt for each:\n🙅 Saying no politely\n💸 Asking for money back\n📞 Complaining to customer support\n⏰ Following up when you're ignored\n🙏 Saying sorry\n🤝 Asking for a favour\n\nThen read it out loud and change anything you'd never actually say. It's still your message.\n\n📤 Send this to the friend who overthinks every text.\n\n#ai #chatgpt #aitips #prompts #communication #productivity #gemini #everydayai",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c5-awkward-messages/01.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c5-awkward-messages/02.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c5-awkward-messages/03.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c5-awkward-messages/04.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c5-awkward-messages/05.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c5-awkward-messages/06.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c5-awkward-messages/07.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c5-awkward-messages/08.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c5-awkward-messages/09.jpg"
+    ],
+    "status": "pending_approval",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-15T19:30:00+05:30",
+    "id": "r4-family-code-word",
+    "kind": "reel",
+    "caption": "Scammers can use AI to copy a loved one's voice from a short clip, then call in a fake \"emergency\". ⚠️\n\nProtect your family in 2 minutes:\n1. Pick a secret code word only your family knows\n2. Ask for it in any panicked call asking for money\n3. Hang up and call them back on the number you already have\n\n🚩 Red flag: pressure to send money right now by gift card, crypto or transfer.\n\nThe FBI and FTC both share this kind of advice.\n\n📤 Send this to your family group and pick your word tonight.\n\n#ai #scamalert #cybersecurity #onlinesafety #voicecloning #aitips #familysafety #techtips",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/r4-family-code-word/reel.mp4"
+    ],
+    "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/r4-family-code-word/cover.jpg",
+    "status": "pending_approval",
+    "media_pages": [
+      "https://pragmaticarun.github.io/aieverything-media/2026-w51/r4-family-code-word/reel.mp4"
+    ],
+    "thumb_offset_ms": 1500,
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-16T19:30:00+05:30",
+    "id": "c6-ai-tutor",
+    "kind": "carousel",
+    "caption": "Any AI chatbot can be a patient, always-available tutor, if you ask the right way. 📚\n\n6 study prompts:\n1️⃣ Explain it simply\n2️⃣ Get an analogy\n3️⃣ Quiz yourself\n4️⃣ Find your gaps\n5️⃣ Make flashcards\n6️⃣ Practise by role-play\n\nAnd always cross-check key facts with your textbook or a trusted site. AI tutors make mistakes too.\n\n💾 Save this for your next exam, new language or new hobby.\n\n#ai #chatgpt #studytips #learnai #aitips #students #gemini #education",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c6-ai-tutor/01.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c6-ai-tutor/02.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c6-ai-tutor/03.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c6-ai-tutor/04.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c6-ai-tutor/05.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c6-ai-tutor/06.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c6-ai-tutor/07.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c6-ai-tutor/08.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c6-ai-tutor/09.jpg"
+    ],
+    "status": "pending_approval",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-17T19:30:00+05:30",
+    "id": "r5-sound-like-you",
+    "kind": "reel",
+    "caption": "\"I wanted to take a moment to express my heartfelt gratitude…\" Nobody talks like that. 🤖\n\nMake AI write like YOU:\n1. Paste 2 or 3 messages you've actually written\n2. Say: \"Match my style, then write [what you need]\"\n3. Fine-tune: \"Shorter.\" \"Less formal.\" \"No emojis.\"\n\nWorks in ChatGPT, Gemini, Claude and most AI assistants.\n\n💾 Save this and try it on your next email or message.\n\n#ai #chatgpt #aitips #writingtips #prompts #productivity #gemini #claude",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/r5-sound-like-you/reel.mp4"
+    ],
+    "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/r5-sound-like-you/cover.jpg",
+    "status": "pending_approval",
+    "media_pages": [
+      "https://pragmaticarun.github.io/aieverything-media/2026-w51/r5-sound-like-you/reel.mp4"
+    ],
+    "thumb_offset_ms": 1500,
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-18T19:30:00+05:30",
+    "id": "c7-spend-less",
+    "kind": "carousel",
+    "caption": "AI won't make you rich, but it's a great sensible friend for everyday money decisions. 💰\n\n6 copy-paste prompts:\n📋 Audit your subscriptions\n📊 Build a simple budget\n🍲 Plan cheaper weekday dinners\n🛑 Pause before you buy\n🎁 Find gifts on a budget\n📞 Ask for a better deal\n\nNever paste bank statements or account numbers, and double-check any maths with a calculator.\n\nNot financial advice. Just smarter planning.\n\n💾 Save this for payday.\n\n#ai #moneytips #budgeting #chatgpt #aitips #savemoney #personalfinance #everydayai",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c7-spend-less/01.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c7-spend-less/02.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c7-spend-less/03.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c7-spend-less/04.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c7-spend-less/05.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c7-spend-less/06.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c7-spend-less/07.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c7-spend-less/08.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c7-spend-less/09.jpg"
+    ],
+    "status": "pending_approval",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-19T19:30:00+05:30",
+    "id": "r6-snap-and-ask",
+    "kind": "reel",
+    "caption": "Stop typing. Show AI a photo instead. 📷\n\nSnap a menu, a label, an error code or a sign, upload it to an AI app and ask your question.\n\nTry: \"Translate this menu. What's vegetarian and not spicy?\"\n\nWorks in ChatGPT, Gemini and Claude (free plans have limits). Keep IDs, cards and bank documents out of it.\n\n💾 Save this for your next trip.\n\n#ai #chatgpt #gemini #aitips #traveltips #techtips #lifehacks #phonetips",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/r6-snap-and-ask/reel.mp4"
+    ],
+    "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/r6-snap-and-ask/cover.jpg",
+    "status": "pending_approval",
+    "media_pages": [
+      "https://pragmaticarun.github.io/aieverything-media/2026-w51/r6-snap-and-ask/reel.mp4"
+    ],
+    "thumb_offset_ms": 1500,
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-20T19:30:00+05:30",
+    "id": "c8-sunday-reset",
+    "kind": "carousel",
+    "caption": "Sunday reset: plan your whole week with AI in about 10 minutes. 🗓️\n\nRun these 6 prompts in order:\n1️⃣ Brain dump\n2️⃣ Cut it down\n3️⃣ Spread it out\n4️⃣ Protect what matters\n5️⃣ Prep for the hard thing\n6️⃣ Review next Sunday\n\nEvery slide has the exact prompt to copy 👉\n\n💾 Save this and do it every Sunday night. Tell me how your week goes 👇\n\n#ai #productivity #planning #chatgpt #aitips #sundayreset #weeklyplanning #gemini",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c8-sunday-reset/01.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c8-sunday-reset/02.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c8-sunday-reset/03.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c8-sunday-reset/04.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c8-sunday-reset/05.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c8-sunday-reset/06.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c8-sunday-reset/07.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c8-sunday-reset/08.jpg"
+    ],
+    "status": "pending_approval",
+    "is_ai_generated": false
   }
 ]

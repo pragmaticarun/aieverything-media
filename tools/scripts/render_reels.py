@@ -65,7 +65,9 @@ def states(sc):
         reveal = 0.7
         def h(show_sub):
             s = f'<div class="sub{vis(show_sub)}">{html.escape(sub)}</div>' if sub else ""
-            return page(t, f'<h1>{sc["title"]}</h1>{s}')
+            # optional pill above the title, e.g. "⚠️ SCAM ALERT" (visible from frame 0)
+            tag = f'<div class="label{" bad" if sc.get("tag_bad") else ""}">{html.escape(sc["tag"])}</div>' if sc.get("tag") else ""
+            return page(t, f'{tag}<h1>{sc["title"]}</h1>{s}')
         if sub:
             out += [(h(False), reveal), (h(True), d - reveal)]
         else:

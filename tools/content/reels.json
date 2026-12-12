@@ -145,5 +145,156 @@
         "title": "Share this with your <em>family group.</em>"
       }
     ]
+  },
+  {
+    "id": "r4-family-code-word",
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.6,
+        "tag": "⚠️ SCAM ALERT",
+        "tag_bad": true,
+        "title": "That panicked call from family <em>might not be them.</em>",
+        "sub": "AI can copy a voice from a short clip."
+      },
+      {
+        "type": "step",
+        "dur": 3.0,
+        "n": "1",
+        "title": "Pick a family code word",
+        "sub": "A secret word or phrase only your family knows."
+      },
+      {
+        "type": "step",
+        "dur": 3.0,
+        "n": "2",
+        "title": "Ask for it in any “emergency” call",
+        "sub": "Real family will know it. A voice clone won't."
+      },
+      {
+        "type": "step",
+        "dur": 3.2,
+        "n": "3",
+        "title": "Hang up and call them back",
+        "sub": "On the number you already have saved."
+      },
+      {
+        "type": "big",
+        "dur": 3.2,
+        "title": "<em>Red flag:</em>",
+        "sub": "Pressure to send money right now, by gift card, crypto or bank transfer."
+      },
+      {
+        "type": "cta",
+        "dur": 3.0,
+        "title": "Send this to your <em>family group.</em>"
+      }
+    ]
+  },
+  {
+    "id": "r5-sound-like-you",
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.4,
+        "tag": "STOP DOING THIS",
+        "tag_bad": true,
+        "title": "Your AI messages sound like a <em>robot.</em>",
+        "sub": "Fix it with one step."
+      },
+      {
+        "type": "chat",
+        "dur": 4.4,
+        "label": "❌ Typical AI",
+        "bad": true,
+        "user": "Write a thank-you message to my team",
+        "ai": [
+          "Dear Team,",
+          "I wanted to take a moment to",
+          "express my heartfelt gratitude…"
+        ],
+        "note": "Nobody talks like this."
+      },
+      {
+        "type": "big",
+        "dur": 2.0,
+        "title": "Show it <em>your</em> writing first:"
+      },
+      {
+        "type": "chat",
+        "dur": 5.8,
+        "label": "✅ Try this",
+        "user": "Here are 3 messages I wrote. Match my style, then write a thank-you to my team.",
+        "ai": [
+          "Hey team! 🙌",
+          "Huge thanks for pulling",
+          "through this week.",
+          "Pizza's on me Friday 🍕"
+        ],
+        "note": "Example. Now it sounds like YOU."
+      },
+      {
+        "type": "big",
+        "dur": 2.8,
+        "title": "Then tell it what to <em>change.</em>",
+        "sub": "“Shorter.” “Less formal.” “No emojis.”"
+      },
+      {
+        "type": "cta",
+        "dur": 3.0,
+        "title": "Save this. <em>Try it tonight.</em>"
+      }
+    ]
+  },
+  {
+    "id": "r6-snap-and-ask",
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.4,
+        "tag": "📷 PHONE TRICK",
+        "title": "Stop typing. <em>Show AI a photo.</em>",
+        "sub": "It can read what your camera sees."
+      },
+      {
+        "type": "step",
+        "dur": 2.6,
+        "n": "1",
+        "title": "Snap a photo",
+        "sub": "A menu, a label, an error code, a sign…"
+      },
+      {
+        "type": "step",
+        "dur": 2.8,
+        "n": "2",
+        "title": "Upload it to an AI app",
+        "sub": "ChatGPT, Gemini, Claude… free plans have limits."
+      },
+      {
+        "type": "chat",
+        "dur": 5.8,
+        "label": "Then ask",
+        "user": "📷 Translate this menu. What's vegetarian and not spicy?",
+        "ai": [
+          "3 good picks:",
+          "• Vegetable risotto",
+          "• Margherita pizza",
+          "• Caprese salad"
+        ],
+        "note": "Example answer"
+      },
+      {
+        "type": "step",
+        "dur": 3.0,
+        "n": "3",
+        "title": "Keep private papers out",
+        "sub": "No IDs, cards or bank documents."
+      },
+      {
+        "type": "cta",
+        "dur": 3.0,
+        "title": "Save this for your <em>next trip.</em>"
+      }
+    ]
   }
 ]

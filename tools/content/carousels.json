@@ -2,51 +2,465 @@
   {
     "id": "c1-prompt-formulas",
     "slides": [
-      {"type": "cover", "kicker": "PROMPTING 101", "title": "Stop asking AI vague questions.", "sub": "Use these 5 prompt formulas instead 👉"},
-      {"type": "tip", "n": "01", "title": "Give it a role", "body": "AI answers better when it knows who it's supposed to be.", "prompt": "Act as a friendly personal trainer. Build me a 20-minute home workout with no equipment."},
-      {"type": "tip", "n": "02", "title": "Give it context", "body": "Who is it for? Why? What have you tried? More context means less generic answers.", "prompt": "I'm a beginner cook with 30 minutes and these ingredients: eggs, rice, spinach. What can I make?"},
-      {"type": "tip", "n": "03", "title": "Let it ask you first", "body": "Don't guess what details matter. Make the AI interview you.", "prompt": "Before you answer, ask me 3 questions so you can give me a better plan."},
-      {"type": "tip", "n": "04", "title": "Ask for options", "body": "One answer is a guess. Three answers is a choice.", "prompt": "Give me 3 different versions: one formal, one friendly, one short."},
-      {"type": "tip", "n": "05", "title": "Make it critique itself", "body": "AI is surprisingly good at spotting holes in its own answers.", "prompt": "Now review your answer. What's weak or missing? Fix it."},
-      {"type": "cta", "title": "Save this for your next chat.", "sub": "Works in ChatGPT, Gemini, Claude and most AI assistants."}
+      {
+        "type": "cover",
+        "kicker": "PROMPTING 101",
+        "title": "Stop asking AI vague questions.",
+        "sub": "Use these 5 prompt formulas instead 👉"
+      },
+      {
+        "type": "tip",
+        "n": "01",
+        "title": "Give it a role",
+        "body": "AI answers better when it knows who it's supposed to be.",
+        "prompt": "Act as a friendly personal trainer. Build me a 20-minute home workout with no equipment."
+      },
+      {
+        "type": "tip",
+        "n": "02",
+        "title": "Give it context",
+        "body": "Who is it for? Why? What have you tried? More context means less generic answers.",
+        "prompt": "I'm a beginner cook with 30 minutes and these ingredients: eggs, rice, spinach. What can I make?"
+      },
+      {
+        "type": "tip",
+        "n": "03",
+        "title": "Let it ask you first",
+        "body": "Don't guess what details matter. Make the AI interview you.",
+        "prompt": "Before you answer, ask me 3 questions so you can give me a better plan."
+      },
+      {
+        "type": "tip",
+        "n": "04",
+        "title": "Ask for options",
+        "body": "One answer is a guess. Three answers is a choice.",
+        "prompt": "Give me 3 different versions: one formal, one friendly, one short."
+      },
+      {
+        "type": "tip",
+        "n": "05",
+        "title": "Make it critique itself",
+        "body": "AI is surprisingly good at spotting holes in its own answers.",
+        "prompt": "Now review your answer. What's weak or missing? Fix it."
+      },
+      {
+        "type": "cta",
+        "title": "Save this for your next chat.",
+        "sub": "Works in ChatGPT, Gemini, Claude and most AI assistants."
+      }
     ]
   },
   {
     "id": "c2-everyday-uses",
     "slides": [
-      {"type": "cover", "kicker": "EVERYDAY AI", "title": "7 boring tasks AI can do for you today.", "sub": "No tech skills needed 👉"},
-      {"type": "tip", "n": "01", "title": "Plan meals from your fridge", "body": "Snap a photo of your fridge or list what's inside.", "prompt": "Here's what I have. Plan 3 dinners for this week and a short shopping list."},
-      {"type": "tip", "n": "02", "title": "Decode confusing letters", "body": "Bills, notices, terms and conditions. Paste the text, remove personal details first.", "prompt": "Explain this in simple words. What do I actually need to do, and by when?"},
-      {"type": "tip", "n": "03", "title": "Fix awkward messages", "body": "That email you've rewritten 4 times? Hand it over.", "prompt": "Make this polite but firm. Keep it under 80 words."},
-      {"type": "tip", "n": "04", "title": "Plan a trip", "body": "Get a day-by-day plan, then tweak it.", "prompt": "Plan 3 relaxed days in Jaipur for a family with two kids. Mid budget."},
-      {"type": "tip", "n": "05", "title": "Compare before you buy", "body": "Turn spec sheets into a decision.", "prompt": "Compare these 2 phones for someone who mostly takes photos and watches videos."},
-      {"type": "tip", "n": "06", "title": "Learn anything faster", "body": "Get a plan that fits your actual schedule.", "prompt": "Make me a 4-week plan to learn basic Excel, 20 minutes a day."},
-      {"type": "tip", "n": "07", "title": "Break down a big task", "body": "Stuck on something overwhelming? Get tiny first steps.", "prompt": "Break 'clean the whole house' into small steps I can do in 15 minutes each."},
-      {"type": "cta", "title": "Which one are you trying first?", "sub": "Tell me in the comments 👇"}
+      {
+        "type": "cover",
+        "kicker": "EVERYDAY AI",
+        "title": "7 boring tasks AI can do for you today.",
+        "sub": "No tech skills needed 👉"
+      },
+      {
+        "type": "tip",
+        "n": "01",
+        "title": "Plan meals from your fridge",
+        "body": "Snap a photo of your fridge or list what's inside.",
+        "prompt": "Here's what I have. Plan 3 dinners for this week and a short shopping list."
+      },
+      {
+        "type": "tip",
+        "n": "02",
+        "title": "Decode confusing letters",
+        "body": "Bills, notices, terms and conditions. Paste the text, remove personal details first.",
+        "prompt": "Explain this in simple words. What do I actually need to do, and by when?"
+      },
+      {
+        "type": "tip",
+        "n": "03",
+        "title": "Fix awkward messages",
+        "body": "That email you've rewritten 4 times? Hand it over.",
+        "prompt": "Make this polite but firm. Keep it under 80 words."
+      },
+      {
+        "type": "tip",
+        "n": "04",
+        "title": "Plan a trip",
+        "body": "Get a day-by-day plan, then tweak it.",
+        "prompt": "Plan 3 relaxed days in Jaipur for a family with two kids. Mid budget."
+      },
+      {
+        "type": "tip",
+        "n": "05",
+        "title": "Compare before you buy",
+        "body": "Turn spec sheets into a decision.",
+        "prompt": "Compare these 2 phones for someone who mostly takes photos and watches videos."
+      },
+      {
+        "type": "tip",
+        "n": "06",
+        "title": "Learn anything faster",
+        "body": "Get a plan that fits your actual schedule.",
+        "prompt": "Make me a 4-week plan to learn basic Excel, 20 minutes a day."
+      },
+      {
+        "type": "tip",
+        "n": "07",
+        "title": "Break down a big task",
+        "body": "Stuck on something overwhelming? Get tiny first steps.",
+        "prompt": "Break 'clean the whole house' into small steps I can do in 15 minutes each."
+      },
+      {
+        "type": "cta",
+        "title": "Which one are you trying first?",
+        "sub": "Tell me in the comments 👇"
+      }
     ]
   },
   {
     "id": "c3-free-tools",
     "slides": [
-      {"type": "cover", "kicker": "BOOKMARK THIS", "title": "5 AI tools with a free plan worth trying.", "sub": "Each one is best at something different 👉"},
-      {"type": "tool", "n": "01", "title": "ChatGPT", "best": "All-round helper", "body": "Writing, planning, brainstorming, explaining things. The easiest place to start."},
-      {"type": "tool", "n": "02", "title": "Google Gemini", "best": "If you live in Google", "body": "Works with Gmail, Docs and other Google apps you already use."},
-      {"type": "tool", "n": "03", "title": "Claude", "best": "Writing and long documents", "body": "Great for thoughtful writing and making sense of long text."},
-      {"type": "tool", "n": "04", "title": "Perplexity", "best": "Research with sources", "body": "Answers questions with links, so you can check where the info came from."},
-      {"type": "tool", "n": "05", "title": "Goblin Tools", "best": "Getting unstuck", "body": "Breaks overwhelming tasks into tiny steps. Simple and surprisingly useful."},
-      {"type": "cta", "title": "Save this and try one this week.", "sub": "Free plans have limits. Check each tool's site for details."}
+      {
+        "type": "cover",
+        "kicker": "BOOKMARK THIS",
+        "title": "5 AI tools with a free plan worth trying.",
+        "sub": "Each one is best at something different 👉"
+      },
+      {
+        "type": "tool",
+        "n": "01",
+        "title": "ChatGPT",
+        "best": "All-round helper",
+        "body": "Writing, planning, brainstorming, explaining things. The easiest place to start."
+      },
+      {
+        "type": "tool",
+        "n": "02",
+        "title": "Google Gemini",
+        "best": "If you live in Google",
+        "body": "Works with Gmail, Docs and other Google apps you already use."
+      },
+      {
+        "type": "tool",
+        "n": "03",
+        "title": "Claude",
+        "best": "Writing and long documents",
+        "body": "Great for thoughtful writing and making sense of long text."
+      },
+      {
+        "type": "tool",
+        "n": "04",
+        "title": "Perplexity",
+        "best": "Research with sources",
+        "body": "Answers questions with links, so you can check where the info came from."
+      },
+      {
+        "type": "tool",
+        "n": "05",
+        "title": "Goblin Tools",
+        "best": "Getting unstuck",
+        "body": "Breaks overwhelming tasks into tiny steps. Simple and surprisingly useful."
+      },
+      {
+        "type": "cta",
+        "title": "Save this and try one this week.",
+        "sub": "Free plans have limits. Check each tool's site for details."
+      }
     ]
   },
   {
     "id": "c4-ai-mistakes",
     "slides": [
-      {"type": "cover", "kicker": "AVOID THESE", "title": "5 AI mistakes almost everyone makes.", "sub": "Number 2 is the big one 👉"},
-      {"type": "tip", "n": "01", "title": "Trusting the first answer", "body": "The first reply is a draft. Push back, ask follow-ups, ask it to improve. The second or third answer is usually better."},
-      {"type": "tip", "n": "02", "title": "Believing everything it says", "body": "AI can sound 100% confident and still be wrong. Double-check facts, numbers, health and money info with a trusted source."},
-      {"type": "tip", "n": "03", "title": "Sharing private info", "body": "Never paste passwords, OTPs, bank details or ID numbers. Remove names and personal details from documents first."},
-      {"type": "tip", "n": "04", "title": "Giving zero context", "body": "\"Write an email\" gets a generic email. Say who it's for, what you want and the tone you need."},
-      {"type": "tip", "n": "05", "title": "Using it only for writing", "body": "AI can also explain, plan, compare, summarize, quiz you and help you decide. Try it on your next problem."},
-      {"type": "cta", "title": "Send this to someone who just started using AI.", "sub": "Follow for one practical AI tip every day."}
+      {
+        "type": "cover",
+        "kicker": "AVOID THESE",
+        "title": "5 AI mistakes almost everyone makes.",
+        "sub": "Number 2 is the big one 👉"
+      },
+      {
+        "type": "tip",
+        "n": "01",
+        "title": "Trusting the first answer",
+        "body": "The first reply is a draft. Push back, ask follow-ups, ask it to improve. The second or third answer is usually better."
+      },
+      {
+        "type": "tip",
+        "n": "02",
+        "title": "Believing everything it says",
+        "body": "AI can sound 100% confident and still be wrong. Double-check facts, numbers, health and money info with a trusted source."
+      },
+      {
+        "type": "tip",
+        "n": "03",
+        "title": "Sharing private info",
+        "body": "Never paste passwords, OTPs, bank details or ID numbers. Remove names and personal details from documents first."
+      },
+      {
+        "type": "tip",
+        "n": "04",
+        "title": "Giving zero context",
+        "body": "\"Write an email\" gets a generic email. Say who it's for, what you want and the tone you need."
+      },
+      {
+        "type": "tip",
+        "n": "05",
+        "title": "Using it only for writing",
+        "body": "AI can also explain, plan, compare, summarize, quiz you and help you decide. Try it on your next problem."
+      },
+      {
+        "type": "cta",
+        "title": "Send this to someone who just started using AI.",
+        "sub": "Follow for one practical AI tip every day."
+      }
+    ]
+  },
+  {
+    "id": "c5-awkward-messages",
+    "slides": [
+      {
+        "type": "cover",
+        "kicker": "COPY-PASTE PROMPTS",
+        "title": "6 awkward messages AI can write for you.",
+        "sub": "Copy the prompt, fill in the [brackets] 👉"
+      },
+      {
+        "type": "tip",
+        "n": "01",
+        "title": "Saying no politely",
+        "body": "Turn down an invite or extra work without sounding rude.",
+        "prompt": "Help me say no to [request]. Warm, short, no long excuses."
+      },
+      {
+        "type": "tip",
+        "n": "02",
+        "title": "Asking for money back",
+        "body": "A friend still owes you and it's getting awkward.",
+        "prompt": "Write a friendly reminder asking [name] to return the money I lent. Light, not awkward."
+      },
+      {
+        "type": "tip",
+        "n": "03",
+        "title": "Complaining to support",
+        "body": "Calm, clear complaints are easier to act on.",
+        "prompt": "Write a firm, polite complaint about [problem]. Say what happened, when, and what I want them to do."
+      },
+      {
+        "type": "tip",
+        "n": "04",
+        "title": "Following up when ignored",
+        "body": "No reply for days? Nudge without sounding annoyed.",
+        "prompt": "Write a short follow-up to my message about [topic]. Friendly, not pushy."
+      },
+      {
+        "type": "tip",
+        "n": "05",
+        "title": "Saying sorry",
+        "body": "Own it without over-explaining.",
+        "prompt": "Help me apologise to [person] for [what happened]. Sincere, simple, no excuses."
+      },
+      {
+        "type": "tip",
+        "n": "06",
+        "title": "Asking for a favour",
+        "body": "Make it easy for them to say yes, or no.",
+        "prompt": "Help me ask [person] for [favour]. Make it easy for them to say no if they can't."
+      },
+      {
+        "type": "tip",
+        "n": "07",
+        "title": "Make it sound like you",
+        "body": "Read it out loud. Change any line you'd never actually say.",
+        "prompt": "Make it more casual, like a text to a friend. Cut it in half."
+      },
+      {
+        "type": "cta",
+        "title": "Save this for your next awkward message.",
+        "sub": "Send it to a friend who overthinks every text 😅"
+      }
+    ]
+  },
+  {
+    "id": "c6-ai-tutor",
+    "slides": [
+      {
+        "type": "cover",
+        "kicker": "LEARN ANYTHING",
+        "title": "Turn any AI chatbot into your personal tutor.",
+        "sub": "6 prompts to learn faster 👉"
+      },
+      {
+        "type": "tip",
+        "n": "01",
+        "title": "Explain it simply",
+        "body": "Start at your level, not textbook level.",
+        "prompt": "Explain [topic] simply, like I'm 12. Use an everyday example."
+      },
+      {
+        "type": "tip",
+        "n": "02",
+        "title": "Get an analogy",
+        "body": "Link the new idea to something you already know.",
+        "prompt": "Give me an analogy for [topic] using cooking or cricket."
+      },
+      {
+        "type": "tip",
+        "n": "03",
+        "title": "Quiz yourself",
+        "body": "Testing yourself makes things stick better than re-reading.",
+        "prompt": "Quiz me on [topic] with 5 questions, one at a time. Wait for my answer each time."
+      },
+      {
+        "type": "tip",
+        "n": "04",
+        "title": "Find your gaps",
+        "body": "Explain it back in your own words. Let AI spot what you missed.",
+        "prompt": "Here's my explanation of [topic]. What did I get wrong or leave out?"
+      },
+      {
+        "type": "tip",
+        "n": "05",
+        "title": "Make flashcards",
+        "body": "Turn messy notes into quick revision.",
+        "prompt": "Turn these notes into 10 flashcards: a question, then a short answer."
+      },
+      {
+        "type": "tip",
+        "n": "06",
+        "title": "Practise by role-play",
+        "body": "Great for languages, interviews and tricky conversations.",
+        "prompt": "Let's role-play ordering at a café in Spanish. Gently correct my mistakes after each reply."
+      },
+      {
+        "type": "tip",
+        "n": "07",
+        "title": "Check the key facts",
+        "body": "AI tutors can be wrong too. Cross-check important facts with your textbook or a trusted site."
+      },
+      {
+        "type": "cta",
+        "title": "Save this for your next exam or new hobby.",
+        "sub": "Works in ChatGPT, Gemini, Claude and most AI assistants."
+      }
+    ]
+  },
+  {
+    "id": "c7-spend-less",
+    "slides": [
+      {
+        "type": "cover",
+        "kicker": "MONEY",
+        "title": "6 AI prompts that help you spend less.",
+        "sub": "Copy, paste, add your numbers 👉"
+      },
+      {
+        "type": "tip",
+        "n": "01",
+        "title": "Audit your subscriptions",
+        "body": "List them yourself. No bank statements or account numbers needed.",
+        "prompt": "Here are my monthly subscriptions and costs: [list]. Which overlap, and which could I pause?"
+      },
+      {
+        "type": "tip",
+        "n": "02",
+        "title": "Build a simple budget",
+        "body": "A plain table beats a budget you never make.",
+        "prompt": "My monthly take-home pay is [amount]. Split it into needs, wants and savings in a simple table."
+      },
+      {
+        "type": "tip",
+        "n": "03",
+        "title": "Cheaper weekday dinners",
+        "body": "Plan around what's affordable, not what's trendy.",
+        "prompt": "Plan 5 cheap, healthy dinners for [number] people using rice, lentils, eggs and seasonal veg. Add a shopping list."
+      },
+      {
+        "type": "tip",
+        "n": "04",
+        "title": "Pause before you buy",
+        "body": "Let AI play the sensible friend.",
+        "prompt": "I want to buy [item] for [price]. Ask me 5 questions to check if it's worth it."
+      },
+      {
+        "type": "tip",
+        "n": "05",
+        "title": "Gifts on a budget",
+        "body": "Thoughtful doesn't have to mean expensive.",
+        "prompt": "Suggest 10 thoughtful gifts under [budget] for [person] who loves [hobby]."
+      },
+      {
+        "type": "tip",
+        "n": "06",
+        "title": "Ask for a better deal",
+        "body": "Phone, internet, gym: it's worth asking.",
+        "prompt": "Write a polite message asking my [provider] about cheaper plans. I've been a customer for [years]."
+      },
+      {
+        "type": "tip",
+        "n": "07",
+        "title": "Check the maths",
+        "body": "AI can get numbers wrong. Double-check totals with a calculator before you decide anything."
+      },
+      {
+        "type": "cta",
+        "title": "Save this for payday.",
+        "sub": "Not financial advice. Just smarter planning."
+      }
+    ]
+  },
+  {
+    "id": "c8-sunday-reset",
+    "slides": [
+      {
+        "type": "cover",
+        "kicker": "SUNDAY RESET",
+        "title": "Plan your whole week with AI in 10 minutes.",
+        "sub": "6 prompts, in this order 👉"
+      },
+      {
+        "type": "tip",
+        "n": "01",
+        "title": "Brain dump",
+        "body": "Type everything on your mind. Messy is fine.",
+        "prompt": "Here's everything on my mind this week: [list]. Sort it into must-do, should-do and can-wait."
+      },
+      {
+        "type": "tip",
+        "n": "02",
+        "title": "Cut it down",
+        "body": "Most weeks are overbooked before they start.",
+        "prompt": "Which of these can I drop, hand off, or do in under 5 minutes?"
+      },
+      {
+        "type": "tip",
+        "n": "03",
+        "title": "Spread it out",
+        "body": "Give each day a realistic load.",
+        "prompt": "Spread my must-dos across Mon to Fri. I'm busiest on [days]. Keep evenings light."
+      },
+      {
+        "type": "tip",
+        "n": "04",
+        "title": "Protect what matters",
+        "body": "Rest and people go in the plan too.",
+        "prompt": "Find 3 slots this week for a 20-minute walk and a call with family."
+      },
+      {
+        "type": "tip",
+        "n": "05",
+        "title": "Prep for the hard thing",
+        "body": "Big meeting, exam or tough chat coming up?",
+        "prompt": "I have [stressful thing] on [day]. Help me prepare in 3 short steps."
+      },
+      {
+        "type": "tip",
+        "n": "06",
+        "title": "Review next Sunday",
+        "body": "Paste your plan and what actually got done.",
+        "prompt": "Here's what I planned vs what I did. What should I change for next week?"
+      },
+      {
+        "type": "cta",
+        "title": "Try it tonight. Save it for every Sunday.",
+        "sub": "Follow for one practical AI tip every day."
+      }
     ]
   }
 ]
