@@ -132,10 +132,13 @@
     "media": [
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/agentic-pillars/01-autonomy.jpg"
     ],
-    "status": "scheduled",
+    "status": "posted",
     "publish_by": "its own one-off scheduled task at the slot time (not the daily 7:17 PM task)",
     "approved": "Approved by Arun in chat on 2026-12-10 (\"Post them all over the weekend and schedule it accordingly for maximum reach\")",
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "posted_at": "2026-12-12T12:30:00+05:30",
+    "media_id": "18136745338839514",
+    "fb_skipped": "not connected"
   },
   {
     "slot": "2026-12-12T15:30:00+05:30",
