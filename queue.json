@@ -196,9 +196,12 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/c2-everyday-uses/08.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/c2-everyday-uses/09.jpg"
     ],
-    "status": "approved",
+    "status": "posted",
     "approved": "Approved by Arun in chat on 2026-12-06 (\"approve week 1\")",
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "posted_at": "2026-12-12T19:22:26+05:30",
+    "media_id": "18104304608426669",
+    "permalink": "https://www.instagram.com/p/Dg2dCWhCuEI/"
   },
   {
     "slot": "2026-12-12T21:00:00+05:30",
