@@ -313,9 +313,12 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/c3-free-tools/06.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/c3-free-tools/07.jpg"
     ],
-    "status": "approved",
+    "status": "posted",
     "approved": "Approved by Arun in chat on 2026-12-06 (\"approve week 1\")",
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "posted_at": "2026-12-13T19:21:35+05:30",
+    "media_id": "17961544059302076",
+    "permalink": "https://www.instagram.com/p/Dg5Bwe8G435/"
   },
   {
     "slot": "2026-12-13T21:00:00+05:30",
