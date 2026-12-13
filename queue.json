@@ -352,8 +352,9 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c5-awkward-messages/08.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c5-awkward-messages/09.jpg"
     ],
-    "status": "pending_approval",
-    "is_ai_generated": false
+    "status": "approved",
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-13 (\"approve week 51\")"
   },
   {
     "slot": "2026-12-15T19:30:00+05:30",
@@ -364,12 +365,13 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/r4-family-code-word/reel.mp4"
     ],
     "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/r4-family-code-word/cover.jpg",
-    "status": "pending_approval",
+    "status": "approved",
     "media_pages": [
       "https://pragmaticarun.github.io/aieverything-media/2026-w51/r4-family-code-word/reel.mp4"
     ],
     "thumb_offset_ms": 1500,
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-13 (\"approve week 51\")"
   },
   {
     "slot": "2026-12-16T19:30:00+05:30",
@@ -387,8 +389,9 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c6-ai-tutor/08.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c6-ai-tutor/09.jpg"
     ],
-    "status": "pending_approval",
-    "is_ai_generated": false
+    "status": "approved",
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-13 (\"approve week 51\")"
   },
   {
     "slot": "2026-12-17T19:30:00+05:30",
@@ -399,12 +402,13 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/r5-sound-like-you/reel.mp4"
     ],
     "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/r5-sound-like-you/cover.jpg",
-    "status": "pending_approval",
+    "status": "approved",
     "media_pages": [
       "https://pragmaticarun.github.io/aieverything-media/2026-w51/r5-sound-like-you/reel.mp4"
     ],
     "thumb_offset_ms": 1500,
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-13 (\"approve week 51\")"
   },
   {
     "slot": "2026-12-18T19:30:00+05:30",
@@ -422,8 +426,9 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c7-spend-less/08.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c7-spend-less/09.jpg"
     ],
-    "status": "pending_approval",
-    "is_ai_generated": false
+    "status": "approved",
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-13 (\"approve week 51\")"
   },
   {
     "slot": "2026-12-19T19:30:00+05:30",
@@ -434,12 +439,13 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/r6-snap-and-ask/reel.mp4"
     ],
     "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/r6-snap-and-ask/cover.jpg",
-    "status": "pending_approval",
+    "status": "approved",
     "media_pages": [
       "https://pragmaticarun.github.io/aieverything-media/2026-w51/r6-snap-and-ask/reel.mp4"
     ],
     "thumb_offset_ms": 1500,
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-13 (\"approve week 51\")"
   },
   {
     "slot": "2026-12-20T19:30:00+05:30",
@@ -456,7 +462,8 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c8-sunday-reset/07.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c8-sunday-reset/08.jpg"
     ],
-    "status": "pending_approval",
-    "is_ai_generated": false
+    "status": "approved",
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-13 (\"approve week 51\")"
   }
 ]
