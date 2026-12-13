@@ -331,10 +331,13 @@
     "media": [
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/agentic-pillars/09-cheat-sheet.jpg"
     ],
-    "status": "scheduled",
+    "status": "posted",
     "publish_by": "its own one-off scheduled task at the slot time (not the daily 7:17 PM task)",
     "approved": "Approved by Arun in chat on 2026-12-10 (\"Post them all over the weekend and schedule it accordingly for maximum reach\")",
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "posted_at": "2026-12-13T21:00:21+05:30",
+    "media_id": "18108220673383453",
+    "fb_skipped": "not connected"
   },
   {
     "slot": "2026-12-14T19:30:00+05:30",
