@@ -355,9 +355,12 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c5-awkward-messages/08.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/c5-awkward-messages/09.jpg"
     ],
-    "status": "approved",
+    "status": "posted",
     "is_ai_generated": false,
-    "approved": "Approved by Arun in chat on 2026-12-13 (\"approve week 51\")"
+    "approved": "Approved by Arun in chat on 2026-12-13 (\"approve week 51\")",
+    "posted_at": "2026-12-14T19:21:42+05:30",
+    "media_id": "18147023122622947",
+    "permalink": "https://www.instagram.com/p/Dg7mjj5kZrX/"
   },
   {
     "slot": "2026-12-15T19:30:00+05:30",
