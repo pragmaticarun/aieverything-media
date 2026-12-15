@@ -371,13 +371,16 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/r4-family-code-word/reel.mp4"
     ],
     "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/r4-family-code-word/cover.jpg",
-    "status": "approved",
+    "status": "posted",
     "media_pages": [
       "https://pragmaticarun.github.io/aieverything-media/2026-w51/r4-family-code-word/reel.mp4"
     ],
     "thumb_offset_ms": 1500,
     "is_ai_generated": false,
-    "approved": "Approved by Arun in chat on 2026-12-13 (\"approve week 51\")"
+    "approved": "Approved by Arun in chat on 2026-12-13 (\"approve week 51\")",
+    "posted_at": "2026-12-15T19:21:58+05:30",
+    "media_id": "18123026629772617",
+    "permalink": "https://www.instagram.com/reel/Dg-LWd3KT2F/"
   },
   {
     "slot": "2026-12-16T19:30:00+05:30",
