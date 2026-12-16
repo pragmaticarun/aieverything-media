@@ -510,5 +510,176 @@
     "status": "approved",
     "is_ai_generated": false,
     "approved": "Approved by Arun in chat on 2026-12-13 (\"approve week 51\")"
+  },
+  {
+    "slot": "2026-12-21T21:00:00+05:30",
+    "id": "ia1-clear-instructions",
+    "kind": "carousel",
+    "series": "inside-ai-agent",
+    "caption": "Every AI agent starts with a written brief, and most problems start there too. ✍️\n\nPart 1 of our new series, Inside an AI agent: how clear instructions shape everything an agent does.\n\nNew parts every Mon, Wed and Fri. Save this and follow @aieverything2027 for the next 8.\n\n#AIAgents #AgenticAI #AIForEveryone #LearnAI #AIExplained #AIEverything",
+    "fb_caption": "New series: Inside an AI agent. 9 short posts on how AI agents are actually built, in plain words.\n\nPart 1: clear instructions. An agent is only as good as the brief it gets, and one confusing word can send it the wrong way.\n\nWhat’s the most confusing instruction you’ve ever been given? 😄",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia1-clear-instructions/01.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia1-clear-instructions/02.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia1-clear-instructions/03.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia1-clear-instructions/04.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia1-clear-instructions/05.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia1-clear-instructions/06.jpg"
+    ],
+    "status": "pending_approval",
+    "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-23T21:00:00+05:30",
+    "id": "ia2-what-it-sees",
+    "kind": "carousel",
+    "series": "inside-ai-agent",
+    "caption": "An AI agent can only work with what’s in front of it. 🗂️\n\nPart 2 of Inside an AI agent: why builders treat what the AI “sees” like a small desk, and keep only what the job needs on it.\n\nSave this and follow @aieverything2027 for the next part.\n\n#AIAgents #AgenticAI #AIForEveryone #LearnAI #AIExplained #AIEverything",
+    "fb_caption": "Inside an AI agent, part 2: what it sees.\n\nAn agent works best with a tidy desk: just the details this job needs, not every file in the office.\n\nIs your actual desk tidy right now? Be honest 😅",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia2-what-it-sees/01.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia2-what-it-sees/02.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia2-what-it-sees/03.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia2-what-it-sees/04.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia2-what-it-sees/05.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia2-what-it-sees/06.jpg"
+    ],
+    "status": "pending_approval",
+    "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-25T21:00:00+05:30",
+    "id": "ia3-good-tools",
+    "kind": "carousel",
+    "series": "inside-ai-agent",
+    "caption": "An AI agent is only as good as the tools it’s given. 🛠️\n\nPart 3 of Inside an AI agent: how clear tool labels and honest error messages make agents work better, sometimes more than extra safety checks do.\n\nSave this and follow @aieverything2027 for the next part.\n\n#AIAgents #AgenticAI #AITools #AIForEveryone #AIExplained #AIEverything",
+    "fb_caption": "Inside an AI agent, part 3: good tools.\n\nTools are how an agent gets things done: search, book, send. And like a toolbox, the labels matter.\n\nWhat’s one app you wish had clearer error messages?",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia3-good-tools/01.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia3-good-tools/02.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia3-good-tools/03.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia3-good-tools/04.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia3-good-tools/05.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia3-good-tools/06.jpg"
+    ],
+    "status": "pending_approval",
+    "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-28T21:00:00+05:30",
+    "id": "ia4-what-it-remembers",
+    "kind": "carousel",
+    "series": "inside-ai-agent",
+    "caption": "AI agents forget everything between sessions. Good ones take notes. 📓\n\nPart 4 of Inside an AI agent: what an agent should remember, and why builders keep your rules separate from its notes.\n\nSave this and follow @aieverything2027 for the next part.\n\n#AIAgents #AgenticAI #AIForEveryone #LearnAI #AIExplained #AIEverything",
+    "fb_caption": "Inside an AI agent, part 4: memory.\n\nThink of a shift handover note: not every detail, just what’s hard to find out again and what comes next.\n\nWhat’s one thing you wish your apps would just remember about you?",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia4-what-it-remembers/01.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia4-what-it-remembers/02.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia4-what-it-remembers/03.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia4-what-it-remembers/04.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia4-what-it-remembers/05.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia4-what-it-remembers/06.jpg"
+    ],
+    "status": "pending_approval",
+    "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-30T21:00:00+05:30",
+    "id": "ia5-the-setup",
+    "kind": "carousel",
+    "series": "inside-ai-agent",
+    "caption": "The AI is the brain. The setup around it does the rest. 🍳\n\nPart 5 of Inside an AI agent: the checks, timers and steps builders wrap around the AI, and why they’re insurance worth keeping.\n\nSave this and follow @aieverything2027 for the next part.\n\n#AIAgents #AgenticAI #AIForEveryone #LearnAI #AIExplained #AIEverything",
+    "fb_caption": "Inside an AI agent, part 5: the setup around it.\n\nA great chef still needs timers, checklists and someone tasting the plate. AI agents are the same.\n\nWhat’s a checklist you’d never skip in your own work?",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia5-the-setup/01.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia5-the-setup/02.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia5-the-setup/03.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia5-the-setup/04.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia5-the-setup/05.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia5-the-setup/06.jpg"
+    ],
+    "status": "pending_approval",
+    "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2027-01-01T21:00:00+05:30",
+    "id": "ia6-working-as-a-team",
+    "kind": "carousel",
+    "series": "inside-ai-agent",
+    "caption": "One AI or a whole team of AIs? Builders start with one. 🤝\n\nPart 6 of Inside an AI agent: when a team of agents helps, and why a good plan up front beats a critic at the end.\n\nSave this and follow @aieverything2027 for the next part.\n\n#AIAgents #AgenticAI #MultiAgent #AIForEveryone #AIExplained #AIEverything",
+    "fb_caption": "Inside an AI agent, part 6: working as a team.\n\nSome jobs split across several AIs: one planning, one doing, one checking. The surprise: the planner mattered more than the checker.\n\nIn your team, who makes the bigger difference: the planner or the reviewer?",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia6-working-as-a-team/01.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia6-working-as-a-team/02.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia6-working-as-a-team/03.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia6-working-as-a-team/04.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia6-working-as-a-team/05.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia6-working-as-a-team/06.jpg"
+    ],
+    "status": "pending_approval",
+    "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2027-01-04T21:00:00+05:30",
+    "id": "ia7-testing-it",
+    "kind": "carousel",
+    "series": "inside-ai-agent",
+    "caption": "How do you know an AI agent is any good? You give it an exam. 📝\n\nPart 7 of Inside an AI agent: how builders test agents, and why they check the exam before blaming the student.\n\nSave this and follow @aieverything2027 for the next part.\n\n#AIAgents #AgenticAI #AIForEveryone #LearnAI #AIExplained #AIEverything",
+    "fb_caption": "Inside an AI agent, part 7: testing it properly.\n\nBuilders give agents the same practice tasks again and again, like a fixed driving-test route. And sometimes the test itself turns out to be wrong.\n\nEver failed a test that turned out to be the test’s fault?",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia7-testing-it/01.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia7-testing-it/02.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia7-testing-it/03.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia7-testing-it/04.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia7-testing-it/05.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia7-testing-it/06.jpg"
+    ],
+    "status": "pending_approval",
+    "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2027-01-06T21:00:00+05:30",
+    "id": "ia8-staying-safe",
+    "kind": "carousel",
+    "series": "inside-ai-agent",
+    "caption": "An agent that can act can also act wrongly. 🛡️\n\nPart 8 of Inside an AI agent: how builders keep agents safe, and why reading something is never the same as obeying it.\n\nSave this and follow @aieverything2027 for the final part.\n\n#AIAgents #AgenticAI #AISafety #AIForEveryone #AIExplained #AIEverything",
+    "fb_caption": "Inside an AI agent, part 8: staying safe.\n\nA good agent is like a good house-sitter: the keys it needs, not the safe code, and a call before anything risky.\n\nWould you let an AI agent pay a bill for you? Why or why not?",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia8-staying-safe/01.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia8-staying-safe/02.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia8-staying-safe/03.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia8-staying-safe/04.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia8-staying-safe/05.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia8-staying-safe/06.jpg"
+    ],
+    "status": "pending_approval",
+    "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2027-01-08T21:00:00+05:30",
+    "id": "ia9-speed-and-cost",
+    "kind": "carousel",
+    "series": "inside-ai-agent",
+    "caption": "Every step an AI agent takes costs time and money. 💸\n\nThe final part of Inside an AI agent: how builders keep agents fast and affordable, and where they refuse to cut corners.\n\nThat’s all 9! Save the series and share it with a friend who’s curious about AI.\n\n#AIAgents #AgenticAI #AIForEveryone #LearnAI #AIExplained #AIEverything",
+    "fb_caption": "Inside an AI agent, part 9: speed and cost. The final part!\n\nCheaper AI is great for the easy stuff. But when it’s time to make a judgement call, builders don’t cut corners.\n\nWhich part of the series was most useful to you?",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia9-speed-and-cost/01.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia9-speed-and-cost/02.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia9-speed-and-cost/03.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia9-speed-and-cost/04.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia9-speed-and-cost/05.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia9-speed-and-cost/06.jpg"
+    ],
+    "status": "pending_approval",
+    "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
+    "is_ai_generated": false
   }
 ]
