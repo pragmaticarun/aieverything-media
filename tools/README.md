@@ -11,3 +11,5 @@
 The daily posting task publishes only `approved` items whose slot date is today (IST).
 
 `scheduled`: approved by Arun for an exact date and time (`slot`). Each one is published by its own one-off scheduled task at that time, to Instagram and (if connected) the Facebook Page using `fb_caption`. The daily posting task never publishes these.
+
+Facebook Page "AI everything" (facebook_organic account 1478936471974893) is connected since 2026-12-17. The daily posting task publishes each due entry to Instagram and then to the Page (carousel → multi-photo post, reel → Facebook Reel), using `fb_caption` if present, else `caption`, and records `fb_post_id` / `fb_error`.

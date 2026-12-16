@@ -118,11 +118,14 @@
     "is_ai_generated": false,
     "posted_at": "2026-12-12T10:00:00+05:30",
     "media_id": "18232959223327206",
-    "fb_skipped": "not connected",
     "permalink": "https://www.instagram.com/p/Dg1cvDBitaD/",
     "fb_media": [
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w50/agentic-pillars/00-cover-fb.jpg"
-    ]
+    ],
+    "fb_status": "scheduled",
+    "fb_scheduled_for": "2026-12-18T21:00:00+05:30",
+    "fb_post_id": "1478936471974893_122113254507565031",
+    "fb_note": "Scheduled natively on the Facebook Page on 2026-12-17 (one a day at 9 PM IST), as Arun chose in chat"
   },
   {
     "slot": "2026-12-12T12:30:00+05:30",
@@ -141,7 +144,10 @@
     "is_ai_generated": false,
     "posted_at": "2026-12-12T12:30:00+05:30",
     "media_id": "18136745338839514",
-    "fb_skipped": "not connected"
+    "fb_status": "scheduled",
+    "fb_scheduled_for": "2026-12-19T21:00:00+05:30",
+    "fb_post_id": "1478936471974893_122113254657565031",
+    "fb_note": "Scheduled natively on the Facebook Page on 2026-12-17 (one a day at 9 PM IST), as Arun chose in chat"
   },
   {
     "slot": "2026-12-12T15:30:00+05:30",
@@ -160,8 +166,11 @@
     "is_ai_generated": false,
     "posted_at": "2026-12-12T15:30:00+05:30",
     "media_id": "18143458210764467",
-    "fb_skipped": "not connected",
-    "permalink": "https://www.instagram.com/p/Dg2CgFpFLGj/"
+    "permalink": "https://www.instagram.com/p/Dg2CgFpFLGj/",
+    "fb_status": "scheduled",
+    "fb_scheduled_for": "2026-12-20T21:00:00+05:30",
+    "fb_post_id": "1478936471974893_122113254723565031",
+    "fb_note": "Scheduled natively on the Facebook Page on 2026-12-17 (one a day at 9 PM IST), as Arun chose in chat"
   },
   {
     "slot": "2026-12-12T17:30:00+05:30",
@@ -181,7 +190,10 @@
     "posted_at": "2026-12-12T17:30:05+05:30",
     "media_id": "18084437810741418",
     "permalink": "https://www.instagram.com/p/Dg2QO8gGw80/",
-    "fb_skipped": "not connected"
+    "fb_status": "scheduled",
+    "fb_scheduled_for": "2026-12-21T21:00:00+05:30",
+    "fb_post_id": "1478936471974893_122113254771565031",
+    "fb_note": "Scheduled natively on the Facebook Page on 2026-12-17 (one a day at 9 PM IST), as Arun chose in chat"
   },
   {
     "slot": "2026-12-12T19:30:00+05:30",
@@ -223,7 +235,10 @@
     "is_ai_generated": false,
     "posted_at": "2026-12-12T21:00:10+05:30",
     "media_id": "18068694659794642",
-    "fb_skipped": "not connected"
+    "fb_status": "scheduled",
+    "fb_scheduled_for": "2026-12-22T21:00:00+05:30",
+    "fb_post_id": "1478936471974893_122113254819565031",
+    "fb_note": "Scheduled natively on the Facebook Page on 2026-12-17 (one a day at 9 PM IST), as Arun chose in chat"
   },
   {
     "slot": "2026-12-13T10:00:00+05:30",
@@ -243,7 +258,10 @@
     "posted_at": "2026-12-13T09:57:30+05:30",
     "media_id": "17983563870140246",
     "permalink": "https://www.instagram.com/p/Dg4BLQjCpNl/",
-    "fb_skipped": "not connected"
+    "fb_status": "scheduled",
+    "fb_scheduled_for": "2026-12-23T21:00:00+05:30",
+    "fb_post_id": "1478936471974893_122113254867565031",
+    "fb_note": "Scheduled natively on the Facebook Page on 2026-12-17 (one a day at 9 PM IST), as Arun chose in chat"
   },
   {
     "slot": "2026-12-13T12:30:00+05:30",
@@ -262,7 +280,10 @@
     "is_ai_generated": false,
     "posted_at": "2026-12-13T12:29:00+05:30",
     "media_id": "18038341289905575",
-    "fb_skipped": "not connected"
+    "fb_status": "scheduled",
+    "fb_scheduled_for": "2026-12-24T21:00:00+05:30",
+    "fb_post_id": "1478936471974893_122113254915565031",
+    "fb_note": "Scheduled natively on the Facebook Page on 2026-12-17 (one a day at 9 PM IST), as Arun chose in chat"
   },
   {
     "slot": "2026-12-13T15:30:00+05:30",
@@ -281,7 +302,10 @@
     "is_ai_generated": false,
     "posted_at": "2026-12-13T15:30:00+05:30",
     "media_id": "18122401634320905",
-    "fb_skipped": "not connected"
+    "fb_status": "scheduled",
+    "fb_scheduled_for": "2026-12-25T21:00:00+05:30",
+    "fb_post_id": "1478936471974893_122113254987565031",
+    "fb_note": "Scheduled natively on the Facebook Page on 2026-12-17 (one a day at 9 PM IST), as Arun chose in chat"
   },
   {
     "slot": "2026-12-13T17:30:00+05:30",
@@ -300,7 +324,10 @@
     "is_ai_generated": false,
     "posted_at": "2026-12-13T17:27:30+05:30",
     "media_id": "18205524142380266",
-    "fb_skipped": "not connected"
+    "fb_status": "scheduled",
+    "fb_scheduled_for": "2026-12-26T21:00:00+05:30",
+    "fb_post_id": "1478936471974893_122113255041565031",
+    "fb_note": "Scheduled natively on the Facebook Page on 2026-12-17 (one a day at 9 PM IST), as Arun chose in chat"
   },
   {
     "slot": "2026-12-13T19:30:00+05:30",
@@ -340,7 +367,10 @@
     "is_ai_generated": false,
     "posted_at": "2026-12-13T21:00:21+05:30",
     "media_id": "18108220673383453",
-    "fb_skipped": "not connected"
+    "fb_status": "scheduled",
+    "fb_scheduled_for": "2026-12-27T21:00:00+05:30",
+    "fb_post_id": "1478936471974893_122113255089565031",
+    "fb_note": "Scheduled natively on the Facebook Page on 2026-12-17 (one a day at 9 PM IST), as Arun chose in chat"
   },
   {
     "slot": "2026-12-14T19:30:00+05:30",
