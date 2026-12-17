@@ -447,13 +447,16 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/r5-sound-like-you/reel.mp4"
     ],
     "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w51/r5-sound-like-you/cover.jpg",
-    "status": "approved",
+    "status": "posted",
     "media_pages": [
       "https://pragmaticarun.github.io/aieverything-media/2026-w51/r5-sound-like-you/reel.mp4"
     ],
     "thumb_offset_ms": 1500,
     "is_ai_generated": false,
-    "approved": "Approved by Arun in chat on 2026-12-13 (\"approve week 51\")"
+    "approved": "Approved by Arun in chat on 2026-12-13 (\"approve week 51\")",
+    "posted_at": "2026-12-17T19:22:21+05:30",
+    "media_id": "17916673083567077",
+    "fb_post_id": "1478936471974893_122113650339565031"
   },
   {
     "slot": "2026-12-18T19:30:00+05:30",
