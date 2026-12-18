@@ -533,9 +533,10 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia1-clear-instructions/05.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia1-clear-instructions/06.jpg"
     ],
-    "status": "pending_approval",
+    "status": "scheduled",
     "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-18 (\"Yes schedule all 9 parts\")"
   },
   {
     "slot": "2026-12-23T21:00:00+05:30",
@@ -552,9 +553,10 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia2-what-it-sees/05.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia2-what-it-sees/06.jpg"
     ],
-    "status": "pending_approval",
+    "status": "scheduled",
     "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-18 (\"Yes schedule all 9 parts\")"
   },
   {
     "slot": "2026-12-25T21:00:00+05:30",
@@ -571,9 +573,10 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia3-good-tools/05.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia3-good-tools/06.jpg"
     ],
-    "status": "pending_approval",
+    "status": "scheduled",
     "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-18 (\"Yes schedule all 9 parts\")"
   },
   {
     "slot": "2026-12-28T21:00:00+05:30",
@@ -590,9 +593,10 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia4-what-it-remembers/05.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia4-what-it-remembers/06.jpg"
     ],
-    "status": "pending_approval",
+    "status": "scheduled",
     "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-18 (\"Yes schedule all 9 parts\")"
   },
   {
     "slot": "2026-12-30T21:00:00+05:30",
@@ -609,9 +613,10 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia5-the-setup/05.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia5-the-setup/06.jpg"
     ],
-    "status": "pending_approval",
+    "status": "scheduled",
     "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-18 (\"Yes schedule all 9 parts\")"
   },
   {
     "slot": "2027-01-01T21:00:00+05:30",
@@ -628,9 +633,10 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia6-working-as-a-team/05.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia6-working-as-a-team/06.jpg"
     ],
-    "status": "pending_approval",
+    "status": "scheduled",
     "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-18 (\"Yes schedule all 9 parts\")"
   },
   {
     "slot": "2027-01-04T21:00:00+05:30",
@@ -647,9 +653,10 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia7-testing-it/05.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia7-testing-it/06.jpg"
     ],
-    "status": "pending_approval",
+    "status": "scheduled",
     "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-18 (\"Yes schedule all 9 parts\")"
   },
   {
     "slot": "2027-01-06T21:00:00+05:30",
@@ -666,9 +673,10 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia8-staying-safe/05.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia8-staying-safe/06.jpg"
     ],
-    "status": "pending_approval",
+    "status": "scheduled",
     "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-18 (\"Yes schedule all 9 parts\")"
   },
   {
     "slot": "2027-01-08T21:00:00+05:30",
@@ -685,8 +693,9 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia9-speed-and-cost/05.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia9-speed-and-cost/06.jpg"
     ],
-    "status": "pending_approval",
+    "status": "scheduled",
     "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-18 (\"Yes schedule all 9 parts\")"
   }
 ]
