@@ -462,5 +462,250 @@
         "sub": "Follow for one practical AI tip every day."
       }
     ]
+  },
+  {
+    "id": "c9-job-hunt",
+    "slides": [
+      {
+        "type": "cover",
+        "kicker": "JOB HUNTING",
+        "title": "7 AI prompts for your next job search.",
+        "sub": "Copy, paste, fill in the [brackets] 👉"
+      },
+      {
+        "type": "tip",
+        "n": "01",
+        "title": "Decode the job ad",
+        "body": "Find out what they really want.",
+        "prompt": "Here's a job ad: [paste]. List the 5 skills they care about most, in plain words."
+      },
+      {
+        "type": "tip",
+        "n": "02",
+        "title": "Match your CV",
+        "body": "Tailor it. Never invent anything.",
+        "prompt": "Here's my CV and the job ad. Which of my real experience should I move to the top?"
+      },
+      {
+        "type": "tip",
+        "n": "03",
+        "title": "Stronger bullet points",
+        "body": "Show results, not just duties.",
+        "prompt": "Rewrite this CV line to show what I achieved: [line]. Don't add numbers I didn't give you."
+      },
+      {
+        "type": "tip",
+        "n": "04",
+        "title": "Draft a cover letter",
+        "body": "A first draft, not the final one.",
+        "prompt": "Write a short cover letter for [role] using only facts from my CV. Under 200 words."
+      },
+      {
+        "type": "tip",
+        "n": "05",
+        "title": "Mock interview",
+        "body": "Practise out loud before the real thing.",
+        "prompt": "Interview me for [role]. Ask one question at a time, then give feedback on my answer."
+      },
+      {
+        "type": "tip",
+        "n": "06",
+        "title": "The tricky questions",
+        "body": "Gaps, career changes, \"why are you leaving?\"",
+        "prompt": "Help me answer 'Why are you leaving?' honestly and positively. The real reason: [reason]."
+      },
+      {
+        "type": "tip",
+        "n": "07",
+        "title": "Follow up",
+        "body": "A short thank-you after the interview.",
+        "prompt": "Write a short thank-you email to [name] after my interview for [role]. Mention [one topic we discussed]."
+      },
+      {
+        "type": "cta",
+        "title": "Save this for your next application.",
+        "sub": "Remove your phone number and address before pasting your CV. And check every line: it's your name on it."
+      }
+    ]
+  },
+  {
+    "id": "c10-big-decisions",
+    "slides": [
+      {
+        "type": "cover",
+        "kicker": "STUCK?",
+        "title": "Make a hard decision with AI in 6 steps.",
+        "sub": "AI won't decide for you. It helps you think 👉"
+      },
+      {
+        "type": "tip",
+        "n": "01",
+        "title": "Lay out your options",
+        "body": "Let it understand your situation first.",
+        "prompt": "I'm deciding between [option A] and [option B]. Ask me 5 questions to understand my situation first."
+      },
+      {
+        "type": "tip",
+        "n": "02",
+        "title": "Rank what matters",
+        "body": "Money, time, people, peace of mind…",
+        "prompt": "Help me list what matters most to me in this decision, then rank it."
+      },
+      {
+        "type": "tip",
+        "n": "03",
+        "title": "Compare side by side",
+        "body": "See it all in one place.",
+        "prompt": "Make a simple table comparing my options on the things I ranked."
+      },
+      {
+        "type": "tip",
+        "n": "04",
+        "title": "Imagine it went wrong",
+        "body": "Spot the problems before they happen.",
+        "prompt": "Imagine I chose [option] and a year later it went badly. What are the most likely reasons?"
+      },
+      {
+        "type": "tip",
+        "n": "05",
+        "title": "Think long term",
+        "body": "Today's easy choice isn't always the best one.",
+        "prompt": "How might each option look for me in 1 month, 1 year and 5 years?"
+      },
+      {
+        "type": "tip",
+        "n": "06",
+        "title": "Find a small test",
+        "body": "Try it before you fully commit.",
+        "prompt": "Is there a small, low-risk way I can test [option] before fully committing?"
+      },
+      {
+        "type": "cta",
+        "title": "Then make the call yourself.",
+        "sub": "For big money, health or legal decisions, talk to a qualified person too."
+      }
+    ]
+  },
+  {
+    "id": "c11-tech-helper",
+    "slides": [
+      {
+        "type": "cover",
+        "kicker": "TECH TROUBLE?",
+        "title": "Turn AI into your patient tech helper.",
+        "sub": "6 prompts for when tech won't behave 👉"
+      },
+      {
+        "type": "tip",
+        "n": "01",
+        "title": "Describe it properly",
+        "body": "Device, what you tried, what you see.",
+        "prompt": "My [phone model] won't [problem]. I already tried [steps]. What should I try next?"
+      },
+      {
+        "type": "tip",
+        "n": "02",
+        "title": "One step at a time",
+        "body": "No more walls of instructions.",
+        "prompt": "Give me one step at a time. Wait until I say 'done' before the next one."
+      },
+      {
+        "type": "tip",
+        "n": "03",
+        "title": "Decode errors",
+        "body": "Copy the exact words, or upload a screenshot.",
+        "prompt": "What does this error mean in simple words, and how do I fix it? [paste error]"
+      },
+      {
+        "type": "tip",
+        "n": "04",
+        "title": "Set up something new",
+        "body": "New phone, TV, printer or smartwatch.",
+        "prompt": "I just got a [device]. Walk me through setting it up, starting with the most important settings."
+      },
+      {
+        "type": "tip",
+        "n": "05",
+        "title": "Free up storage",
+        "body": "Phone full again?",
+        "prompt": "My [phone model] storage is full. What are the safest things to clear first?"
+      },
+      {
+        "type": "tip",
+        "n": "06",
+        "title": "Back up first",
+        "body": "Before you reset or delete anything.",
+        "prompt": "Before I do this, could I lose photos or data? How do I back up first?"
+      },
+      {
+        "type": "tip",
+        "n": "07",
+        "title": "Know when to stop",
+        "body": "Never share passwords or OTPs in a chat. If it involves money or your accounts, go to the official support team."
+      },
+      {
+        "type": "cta",
+        "title": "Save this for the next tech meltdown.",
+        "sub": "Send it to the family member who always calls you for help 😄"
+      }
+    ]
+  },
+  {
+    "id": "c12-goals-that-stick",
+    "slides": [
+      {
+        "type": "cover",
+        "kicker": "GOALS",
+        "title": "Set a goal you'll actually keep, with AI.",
+        "sub": "6 prompts from wish to plan 👉"
+      },
+      {
+        "type": "tip",
+        "n": "01",
+        "title": "Make it specific",
+        "body": "\"Get fit\" is a wish, not a plan.",
+        "prompt": "My goal is '[vague goal]'. Help me turn it into one clear goal I can measure."
+      },
+      {
+        "type": "tip",
+        "n": "02",
+        "title": "Start tiny",
+        "body": "Small enough to do tonight.",
+        "prompt": "Give me a first step for this goal so small I can do it in 10 minutes today."
+      },
+      {
+        "type": "tip",
+        "n": "03",
+        "title": "Plan the first month",
+        "body": "Fit it around your real life.",
+        "prompt": "Make a simple 4-week plan for this goal. I have [time] on [days]."
+      },
+      {
+        "type": "tip",
+        "n": "04",
+        "title": "Plan for bad days",
+        "body": "They will come. Be ready.",
+        "prompt": "What will probably stop me? Give me an easy backup plan for each one."
+      },
+      {
+        "type": "tip",
+        "n": "05",
+        "title": "Track it simply",
+        "body": "Tick boxes beat good intentions.",
+        "prompt": "Make a simple weekly checklist I can tick off for this goal."
+      },
+      {
+        "type": "tip",
+        "n": "06",
+        "title": "Check in every week",
+        "body": "Adjust, don't give up.",
+        "prompt": "Here's how my week went: [notes]. What worked, and what should I change?"
+      },
+      {
+        "type": "cta",
+        "title": "Pick one goal. Start tonight.",
+        "sub": "Save this and come back to it every Sunday."
+      }
+    ]
   }
 ]

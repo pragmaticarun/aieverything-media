@@ -296,5 +296,164 @@
         "title": "Save this for your <em>next trip.</em>"
       }
     ]
+  },
+  {
+    "id": "r7-scam-check",
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.4,
+        "tag": "⚠️ SCAM CHECK",
+        "tag_bad": true,
+        "title": "Got a weird text? <em>Don't tap the link.</em>",
+        "sub": "Ask AI first."
+      },
+      {
+        "type": "step",
+        "dur": 2.4,
+        "n": "1",
+        "title": "Don't tap anything",
+        "sub": "Not even to “just check”."
+      },
+      {
+        "type": "step",
+        "dur": 2.8,
+        "n": "2",
+        "title": "Copy the message text",
+        "sub": "Delete your name, numbers and anything personal."
+      },
+      {
+        "type": "chat",
+        "dur": 6.0,
+        "label": "Then ask any AI",
+        "user": "Is this a scam? “Your parcel is on hold. Pay a small fee here: [link]”",
+        "ai": [
+          "🚩 Likely a scam:",
+          "• Unexpected and urgent",
+          "• Asks you to pay",
+          "• Strange link"
+        ],
+        "note": "Example answer"
+      },
+      {
+        "type": "big",
+        "dur": 3.0,
+        "title": "AI can miss some. <em>Doubt = don't.</em>",
+        "sub": "Check in the company's official app or website."
+      },
+      {
+        "type": "big",
+        "dur": 2.6,
+        "title": "Lost money in India? <em>Call 1930.</em>",
+        "sub": "Or report at cybercrime.gov.in"
+      },
+      {
+        "type": "cta",
+        "dur": 3.0,
+        "title": "Send this to your <em>family group.</em>"
+      }
+    ]
+  },
+  {
+    "id": "r8-too-nice",
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.4,
+        "tag": "🤖 AI TRICK",
+        "title": "Your AI is <em>too nice</em> to you.",
+        "sub": "Here's how to get the truth."
+      },
+      {
+        "type": "chat",
+        "dur": 4.6,
+        "label": "❌ Typical AI",
+        "bad": true,
+        "user": "Here's my plan to start a home bakery. Thoughts?",
+        "ai": [
+          "What a wonderful idea! 🎉",
+          "You're going to do great…"
+        ],
+        "note": "Nice. Not useful."
+      },
+      {
+        "type": "big",
+        "dur": 2.0,
+        "title": "Ask for <em>honesty</em> instead:"
+      },
+      {
+        "type": "chat",
+        "dur": 6.0,
+        "label": "✅ Try this",
+        "user": "Be brutally honest. Give me 3 reasons my plan could fail, and how to fix each.",
+        "ai": [
+          "1. Prices may not cover costs",
+          "2. Check food licence rules",
+          "3. Orders may clash with work"
+        ],
+        "note": "Example. Now you can fix it."
+      },
+      {
+        "type": "big",
+        "dur": 2.8,
+        "title": "Use it before any <em>big decision.</em>",
+        "sub": "Plans, CVs, business ideas, emails."
+      },
+      {
+        "type": "cta",
+        "dur": 3.0,
+        "title": "Save this for your <em>next big idea.</em>"
+      }
+    ]
+  },
+  {
+    "id": "r9-just-talk",
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.4,
+        "tag": "🎙️ NO TYPING",
+        "title": "Too tired to type? <em>Just talk to AI.</em>",
+        "sub": "Like a phone call."
+      },
+      {
+        "type": "step",
+        "dur": 2.6,
+        "n": "1",
+        "title": "Open ChatGPT or Gemini",
+        "sub": "Both apps have free voice chat, with limits."
+      },
+      {
+        "type": "step",
+        "dur": 2.6,
+        "n": "2",
+        "title": "Tap the voice button",
+        "sub": "The sound-wave icon in the chat bar."
+      },
+      {
+        "type": "chat",
+        "dur": 5.8,
+        "label": "Then just say",
+        "user": "🎙️ I've got eggs, onions and rice. What can I cook in 15 minutes?",
+        "ai": [
+          "Try egg fried rice:",
+          "1. Fry the onions",
+          "2. Scramble the eggs",
+          "3. Toss in the rice"
+        ],
+        "note": "Example answer"
+      },
+      {
+        "type": "big",
+        "dur": 3.0,
+        "title": "Great for <em>cooking, walks and practice.</em>",
+        "sub": "Ask follow-ups out loud, like a real chat."
+      },
+      {
+        "type": "cta",
+        "dur": 3.0,
+        "title": "Send this to someone who <em>hates typing.</em>"
+      }
+    ]
   }
 ]
