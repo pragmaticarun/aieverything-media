@@ -542,9 +542,10 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/c9-job-hunt/08.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/c9-job-hunt/09.jpg"
     ],
-    "status": "approved",
+    "status": "missed",
     "is_ai_generated": false,
-    "approved": "Approved by Arun in chat on 2026-12-21 (\"Approved\")"
+    "approved": "Approved by Arun in chat on 2026-12-21 (\"Approved\")",
+    "missed_note": "Approved at 19:56 IST on 2026-12-21, after its 19:30 slot; not posted late per daily-run rules"
   },
   {
     "slot": "2026-12-21T21:00:00+05:30",
@@ -579,13 +580,17 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/r7-scam-check/reel.mp4"
     ],
     "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/r7-scam-check/cover.jpg",
-    "status": "approved",
+    "status": "posted",
     "media_pages": [
       "https://pragmaticarun.github.io/aieverything-media/2026-w52/r7-scam-check/reel.mp4"
     ],
     "thumb_offset_ms": 1500,
     "is_ai_generated": false,
-    "approved": "Approved by Arun in chat on 2026-12-21 (\"Approved\")"
+    "approved": "Approved by Arun in chat on 2026-12-21 (\"Approved\")",
+    "posted_at": "2026-12-22T19:21:44+05:30",
+    "media_id": "18125460679756734",
+    "fb_post_id": "1478936471974893_122115705561565031",
+    "permalink": "https://www.instagram.com/reel/DhQM234uoDq/"
   },
   {
     "slot": "2026-12-23T19:30:00+05:30",
