@@ -630,10 +630,14 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia2-what-it-sees/05.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia2-what-it-sees/06.jpg"
     ],
-    "status": "scheduled",
+    "status": "posted",
     "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
     "is_ai_generated": false,
-    "approved": "Approved by Arun in chat on 2026-12-18 (\"Yes schedule all 9 parts\")"
+    "approved": "Approved by Arun in chat on 2026-12-18 (\"Yes schedule all 9 parts\")",
+    "posted_at": "2026-12-23T21:01:22+05:30",
+    "media_id": "18135527983930591",
+    "fb_post_id": "1478936471974893_122116142241565031",
+    "permalink": "https://www.instagram.com/p/DhS9DlXFCOR/"
   },
   {
     "slot": "2026-12-24T19:30:00+05:30",
