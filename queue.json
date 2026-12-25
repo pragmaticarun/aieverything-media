@@ -701,6 +701,20 @@
     "approved": "Approved by Arun in chat on 2026-12-18 (\"Yes schedule all 9 parts\")"
   },
   {
+    "slot": "2026-12-26T12:30:00+05:30",
+    "id": "course-open",
+    "kind": "image",
+    "caption": "Our daily tips show you what to ask AI. This course shows you how AI actually works. 🎓\n\nAI Everything starts at “what is AI?” and goes all the way to building your own AI apps and agents.\n\n• 17 modules and 109 lessons, from beginner to expert\n• A quiz with every lesson\n• The first module is free: 6 lessons, no card needed\n\nThe full course is a paid plan, so try the free module first and see if it’s for you.\n\n👉 Start at the link in our bio: ai-everything.org\n\nTag a friend who keeps saying “I really should learn AI”.\n\n#LearnAI #ArtificialIntelligence #AIForEveryone #AICourse #GenerativeAI #AIAgents #AIEverything",
+    "fb_caption": "Want to understand AI, not just use it?\n\nAI Everything is our course that starts at “what is AI?” and goes all the way to building your own AI apps and agents. The first module is free: 6 lessons, no card needed. The full course is a paid plan.\n\nStart here: https://ai-everything.org\n\nWhat’s the one thing about AI you’ve always wanted explained properly?",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/course-post/01.jpg"
+    ],
+    "status": "scheduled",
+    "publish_by": "its own one-off scheduled task at the slot time, Instagram only (not the daily 7:17 PM task)",
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-25 (\"Schedule it\")"
+  },
+  {
     "slot": "2026-12-26T19:30:00+05:30",
     "id": "r9-just-talk",
     "kind": "reel",
