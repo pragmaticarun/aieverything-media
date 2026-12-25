@@ -799,8 +799,8 @@
     "id": "ia6-working-as-a-team",
     "kind": "carousel",
     "series": "inside-ai-agent",
-    "caption": "One AI or a whole team of AIs? Builders start with one. 🤝\n\nPart 6 of Inside an AI agent: when a team of agents helps, and why a good plan up front beats a critic at the end.\n\nSave this and follow @aieverything2027 for the next part.\n\n#AIAgents #AgenticAI #MultiAgent #AIForEveryone #AIExplained #AIEverything",
-    "fb_caption": "Inside an AI agent, part 6: working as a team.\n\nSome jobs split across several AIs: one planning, one doing, one checking. The surprise: the planner mattered more than the checker.\n\nIn your team, who makes the bigger difference: the planner or the reviewer?",
+    "caption": "One AI or a whole team of AIs? Builders start with one. 🤝\n\nPart 6 of Inside an AI agent: when a team of agents helps, and what a planner and a checker each add.\n\nSave this and follow @aieverything2027 for the next part.\n\n#AIAgents #AgenticAI #MultiAgent #AIForEveryone #AIExplained #AIEverything",
+    "fb_caption": "Inside an AI agent, part 6: working as a team.\n\nSome jobs split across several AIs: one planning, one doing, one checking. In small trials, the planner got an AI to ask before acting, and the checker caught mistakes our tests had missed.\n\nIn your team, who makes the bigger difference: the planner or the reviewer?",
     "media": [
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia6-working-as-a-team/01.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia6-working-as-a-team/02.jpg",
