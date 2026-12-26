@@ -898,8 +898,9 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c13-fix-bad-answers/08.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c13-fix-bad-answers/09.jpg"
     ],
-    "status": "pending_approval",
-    "is_ai_generated": false
+    "status": "approved",
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-26 (\"Approve week 53\")"
   },
   {
     "slot": "2026-12-29T19:30:00+05:30",
@@ -910,12 +911,13 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/r10-before-you-agree/reel.mp4"
     ],
     "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/r10-before-you-agree/cover.jpg",
-    "status": "pending_approval",
+    "status": "approved",
     "media_pages": [
       "https://pragmaticarun.github.io/aieverything-media/2026-w53/r10-before-you-agree/reel.mp4"
     ],
     "thumb_offset_ms": 1500,
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-26 (\"Approve week 53\")"
   },
   {
     "slot": "2026-12-30T19:30:00+05:30",
@@ -932,8 +934,9 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c14-host-at-home/07.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c14-host-at-home/08.jpg"
     ],
-    "status": "pending_approval",
-    "is_ai_generated": false
+    "status": "approved",
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-26 (\"Approve week 53\")"
   },
   {
     "slot": "2026-12-31T19:30:00+05:30",
@@ -944,12 +947,13 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/r11-check-my-english/reel.mp4"
     ],
     "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/r11-check-my-english/cover.jpg",
-    "status": "pending_approval",
+    "status": "approved",
     "media_pages": [
       "https://pragmaticarun.github.io/aieverything-media/2026-w53/r11-check-my-english/reel.mp4"
     ],
     "thumb_offset_ms": 1500,
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-26 (\"Approve week 53\")"
   },
   {
     "slot": "2027-01-01T19:30:00+05:30",
@@ -967,8 +971,9 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c15-doctor-visit/08.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c15-doctor-visit/09.jpg"
     ],
-    "status": "pending_approval",
-    "is_ai_generated": false
+    "status": "approved",
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-26 (\"Approve week 53\")"
   },
   {
     "slot": "2027-01-02T19:30:00+05:30",
@@ -979,12 +984,13 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/r12-short-answers/reel.mp4"
     ],
     "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/r12-short-answers/cover.jpg",
-    "status": "pending_approval",
+    "status": "approved",
     "media_pages": [
       "https://pragmaticarun.github.io/aieverything-media/2026-w53/r12-short-answers/reel.mp4"
     ],
     "thumb_offset_ms": 1500,
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-26 (\"Approve week 53\")"
   },
   {
     "slot": "2027-01-03T19:30:00+05:30",
@@ -1002,7 +1008,8 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c16-sell-old-stuff/08.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c16-sell-old-stuff/09.jpg"
     ],
-    "status": "pending_approval",
-    "is_ai_generated": false
+    "status": "approved",
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2026-12-26 (\"Approve week 53\")"
   }
 ]
