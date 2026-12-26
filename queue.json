@@ -881,5 +881,128 @@
     "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
     "is_ai_generated": false,
     "approved": "Approved by Arun in chat on 2026-12-18 (\"Yes schedule all 9 parts\")"
+  },
+  {
+    "slot": "2026-12-28T19:30:00+05:30",
+    "id": "c13-fix-bad-answers",
+    "kind": "carousel",
+    "caption": "Got a bad AI answer? Don't close the chat. Steer it. 🧭\n\n7 copy-paste follow-ups:\n1️⃣ Too complicated\n2️⃣ Too generic\n3️⃣ Wrong tone\n4️⃣ Hard to scan\n5️⃣ Not sure it's right\n6️⃣ Almost perfect\n7️⃣ Going in circles\n\nWorks in ChatGPT, Gemini, Claude and most AI assistants.\n\n💾 Save this for your next AI chat.\n\n#ai #chatgpt #aitips #prompts #promptengineering #productivity #gemini #everydayai",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c13-fix-bad-answers/01.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c13-fix-bad-answers/02.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c13-fix-bad-answers/03.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c13-fix-bad-answers/04.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c13-fix-bad-answers/05.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c13-fix-bad-answers/06.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c13-fix-bad-answers/07.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c13-fix-bad-answers/08.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c13-fix-bad-answers/09.jpg"
+    ],
+    "status": "pending_approval",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-29T19:30:00+05:30",
+    "id": "r10-before-you-agree",
+    "kind": "reel",
+    "caption": "Nobody reads the terms and conditions. Let AI read them for you. 📜\n\n1. Copy the terms (or just the payment and cancel part)\n2. Paste into any AI chatbot and ask:\n👉 \"Summarise these terms. Flag auto-renewals, hidden fees, cancel rules and data sharing.\"\n\nAI can miss things, so always read the cancel and refund part yourself.\n\n📤 Send this to someone who never reads the T&Cs.\n\n#ai #chatgpt #aitips #termsandconditions #subscriptions #onlinesafety #moneytips #techtips",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/r10-before-you-agree/reel.mp4"
+    ],
+    "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/r10-before-you-agree/cover.jpg",
+    "status": "pending_approval",
+    "media_pages": [
+      "https://pragmaticarun.github.io/aieverything-media/2026-w53/r10-before-you-agree/reel.mp4"
+    ],
+    "thumb_offset_ms": 1500,
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-30T19:30:00+05:30",
+    "id": "c14-host-at-home",
+    "kind": "carousel",
+    "caption": "Hosting friends or family at home? Let AI do the planning so you can enjoy the evening. 🍽️\n\n6 copy-paste prompts:\n🥘 Plan the menu\n🛒 Make the shopping list\n⏰ Plan your cooking time\n✉️ Write the invite\n🎲 Plan something fun\n♻️ Use the leftovers\n\n💾 Save this for your next get-together.\n\n#ai #chatgpt #aitips #hosting #partyplanning #mealplanning #homelife #everydayai",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c14-host-at-home/01.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c14-host-at-home/02.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c14-host-at-home/03.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c14-host-at-home/04.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c14-host-at-home/05.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c14-host-at-home/06.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c14-host-at-home/07.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c14-host-at-home/08.jpg"
+    ],
+    "status": "pending_approval",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2026-12-31T19:30:00+05:30",
+    "id": "r11-check-my-english",
+    "kind": "reel",
+    "caption": "Not sure your English is right before you hit send? Don't guess. ✍️\n\nPaste your message and add:\n👉 \"Fix my grammar, keep my words, explain each change.\"\n\nNeed a tone? Add \"Make it polite and professional.\"\n\nRead the changes each time. That's how you get better.\n\n💾 Save this for your next important email.\n\n#ai #chatgpt #aitips #englishgrammar #learnenglish #writingtips #emailtips #gemini",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/r11-check-my-english/reel.mp4"
+    ],
+    "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/r11-check-my-english/cover.jpg",
+    "status": "pending_approval",
+    "media_pages": [
+      "https://pragmaticarun.github.io/aieverything-media/2026-w53/r11-check-my-english/reel.mp4"
+    ],
+    "thumb_offset_ms": 1500,
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2027-01-01T19:30:00+05:30",
+    "id": "c15-doctor-visit",
+    "kind": "carousel",
+    "caption": "Ever left a doctor's appointment and remembered the question you forgot to ask? 🩺\n\nUse AI to prepare:\n1️⃣ Write a symptom timeline\n2️⃣ List your questions\n3️⃣ List your medicines\n4️⃣ Decode medical words\n5️⃣ Keep the instructions\n6️⃣ Help a parent prepare\n\nAI is not a doctor. Never start, stop or change a medicine because of a chat, and leave out your name and ID numbers.\n\n💾 Save this for your next appointment.\n\n#ai #chatgpt #aitips #healthtips #doctorvisit #caregiving #everydayai #lifehacks",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c15-doctor-visit/01.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c15-doctor-visit/02.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c15-doctor-visit/03.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c15-doctor-visit/04.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c15-doctor-visit/05.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c15-doctor-visit/06.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c15-doctor-visit/07.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c15-doctor-visit/08.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c15-doctor-visit/09.jpg"
+    ],
+    "status": "pending_approval",
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2027-01-02T19:30:00+05:30",
+    "id": "r12-short-answers",
+    "kind": "reel",
+    "caption": "Asked AI a simple question and got an essay back? 😴\n\nAdd one line to the end of your question:\n👉 \"Answer in 5 short bullet points.\"\n\nShort, clear and easy to use. Change the number to whatever you need.\n\n📤 Send this to someone who hates long answers.\n\n#ai #chatgpt #aitips #prompts #productivity #gemini #claude #techtips",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/r12-short-answers/reel.mp4"
+    ],
+    "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/r12-short-answers/cover.jpg",
+    "status": "pending_approval",
+    "media_pages": [
+      "https://pragmaticarun.github.io/aieverything-media/2026-w53/r12-short-answers/reel.mp4"
+    ],
+    "thumb_offset_ms": 1500,
+    "is_ai_generated": false
+  },
+  {
+    "slot": "2027-01-03T19:30:00+05:30",
+    "id": "c16-sell-old-stuff",
+    "kind": "carousel",
+    "caption": "That old phone, bike or cupboard full of stuff could be cash. AI can help you sell it. 📦\n\n7 steps:\n1️⃣ Decide what goes\n2️⃣ Write a clear title\n3️⃣ Describe it honestly\n4️⃣ Set a fair price\n5️⃣ Take better photos\n6️⃣ Reply to buyers\n7️⃣ Stay safe\n\nRemember: you never need your UPI PIN, or a QR code scan, to receive money.\n\n💾 Save this for your weekend clear-out.\n\n#ai #chatgpt #aitips #declutter #sellonline #moneytips #upisafety #everydayai",
+    "media": [
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c16-sell-old-stuff/01.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c16-sell-old-stuff/02.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c16-sell-old-stuff/03.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c16-sell-old-stuff/04.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c16-sell-old-stuff/05.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c16-sell-old-stuff/06.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c16-sell-old-stuff/07.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c16-sell-old-stuff/08.jpg",
+      "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c16-sell-old-stuff/09.jpg"
+    ],
+    "status": "pending_approval",
+    "is_ai_generated": false
   }
 ]

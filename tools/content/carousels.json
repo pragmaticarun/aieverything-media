@@ -707,5 +707,256 @@
         "sub": "Save this and come back to it every Sunday."
       }
     ]
+  },
+  {
+    "id": "c13-fix-bad-answers",
+    "slides": [
+      {
+        "type": "cover",
+        "kicker": "FOLLOW-UPS",
+        "title": "Bad AI answer? Don't start over. Fix it.",
+        "sub": "7 follow-ups that save the chat 👉"
+      },
+      {
+        "type": "tip",
+        "n": "01",
+        "title": "Too complicated",
+        "body": "Lost you halfway through?",
+        "prompt": "Explain that again in plain words. No jargon, short sentences."
+      },
+      {
+        "type": "tip",
+        "n": "02",
+        "title": "Too generic",
+        "body": "Sounds like it's written for anyone.",
+        "prompt": "Make this specific to me: I'm [who you are], and I need it for [what]."
+      },
+      {
+        "type": "tip",
+        "n": "03",
+        "title": "Wrong tone",
+        "body": "Right words, wrong feel.",
+        "prompt": "Keep the meaning, but make it warmer and more relaxed."
+      },
+      {
+        "type": "tip",
+        "n": "04",
+        "title": "Hard to scan",
+        "body": "A wall of text helps no one.",
+        "prompt": "Turn this into a short checklist I can tick off."
+      },
+      {
+        "type": "tip",
+        "n": "05",
+        "title": "Not sure it's right",
+        "body": "Sounding sure is not the same as being right.",
+        "prompt": "Which parts of this should I double-check, and where?"
+      },
+      {
+        "type": "tip",
+        "n": "06",
+        "title": "Almost perfect",
+        "body": "Don't let it rewrite everything.",
+        "prompt": "Keep everything the same. Only change [the part you want changed]."
+      },
+      {
+        "type": "tip",
+        "n": "07",
+        "title": "Going in circles",
+        "body": "Start a fresh chat, but keep the good bits.",
+        "prompt": "Sum up what we've agreed so far in 5 lines. I'll paste it into a new chat."
+      },
+      {
+        "type": "cta",
+        "title": "Don't restart. Just redirect.",
+        "sub": "Save this for your next AI chat."
+      }
+    ]
+  },
+  {
+    "id": "c14-host-at-home",
+    "slides": [
+      {
+        "type": "cover",
+        "kicker": "HOSTING",
+        "title": "Hosting at home? Let AI do the planning.",
+        "sub": "6 prompts for a calmer get-together 👉"
+      },
+      {
+        "type": "tip",
+        "n": "01",
+        "title": "Plan the menu",
+        "body": "Simple food that suits everyone.",
+        "prompt": "Plan an easy menu for [number] guests. [number] are vegetarian. I have [hours] to cook."
+      },
+      {
+        "type": "tip",
+        "n": "02",
+        "title": "Make the shopping list",
+        "body": "Grouped, so the shop is quick.",
+        "prompt": "Turn this menu into a shopping list grouped by section, with quantities."
+      },
+      {
+        "type": "tip",
+        "n": "03",
+        "title": "Time your cooking",
+        "body": "No last-minute panic.",
+        "prompt": "Guests arrive at [time]. Make a timeline of what to cook and when, starting the day before."
+      },
+      {
+        "type": "tip",
+        "n": "04",
+        "title": "Write the invite",
+        "body": "Warm, clear, all the details.",
+        "prompt": "Write a short, friendly invite for [occasion] at my place on [date] at [time]. Ask about food allergies."
+      },
+      {
+        "type": "tip",
+        "n": "05",
+        "title": "Plan something fun",
+        "body": "Easy games for every age.",
+        "prompt": "Suggest 5 easy games for a group aged [ages]. No special equipment."
+      },
+      {
+        "type": "tip",
+        "n": "06",
+        "title": "Use the leftovers",
+        "body": "Nothing goes to waste.",
+        "prompt": "I have leftover [items]. Give me 3 quick meals I can make tomorrow."
+      },
+      {
+        "type": "cta",
+        "title": "Plan less. Enjoy your guests more.",
+        "sub": "Save this for your next get-together."
+      }
+    ]
+  },
+  {
+    "id": "c15-doctor-visit",
+    "slides": [
+      {
+        "type": "cover",
+        "kicker": "HEALTH",
+        "title": "Walk into your next doctor visit prepared.",
+        "sub": "6 ways AI helps you get ready 👉"
+      },
+      {
+        "type": "tip",
+        "n": "01",
+        "title": "Write a symptom timeline",
+        "body": "Doctors need the full story.",
+        "prompt": "Help me write a short timeline of my symptoms: [what, when it started, what makes it better or worse]."
+      },
+      {
+        "type": "tip",
+        "n": "02",
+        "title": "List your questions",
+        "body": "So you don't forget them in the room.",
+        "prompt": "I'm seeing a doctor about [issue]. What are the 5 most useful questions to ask?"
+      },
+      {
+        "type": "tip",
+        "n": "03",
+        "title": "List your medicines",
+        "body": "Include vitamins and supplements.",
+        "prompt": "Turn this into a neat list of my medicines, doses and when I take them: [list]."
+      },
+      {
+        "type": "tip",
+        "n": "04",
+        "title": "Decode medical words",
+        "body": "Understand it. Don't self-diagnose.",
+        "prompt": "Explain these words from my report in simple language: [words]. Don't diagnose me."
+      },
+      {
+        "type": "tip",
+        "n": "05",
+        "title": "Keep the instructions",
+        "body": "Write them down before you forget.",
+        "prompt": "Here are my notes from the visit: [notes]. Turn them into a simple daily checklist."
+      },
+      {
+        "type": "tip",
+        "n": "06",
+        "title": "Help a parent prepare",
+        "body": "Going along to an appointment?",
+        "prompt": "My [parent] has a check-up for [issue]. Help me write a short summary for the doctor."
+      },
+      {
+        "type": "tip",
+        "n": "07",
+        "title": "Know the limits",
+        "body": "AI is not your doctor. Never start, stop or change a medicine because of a chat. Leave out your name and ID numbers."
+      },
+      {
+        "type": "cta",
+        "title": "Prepare with AI. Decide with your doctor.",
+        "sub": "Save this for your next appointment."
+      }
+    ]
+  },
+  {
+    "id": "c16-sell-old-stuff",
+    "slides": [
+      {
+        "type": "cover",
+        "kicker": "DECLUTTER",
+        "title": "Sell the stuff you don't use, with AI.",
+        "sub": "7 steps from cupboard to cash 👉"
+      },
+      {
+        "type": "tip",
+        "n": "01",
+        "title": "Decide what goes",
+        "body": "Be honest with yourself.",
+        "prompt": "Ask me 5 quick questions to decide if I should keep, sell or donate my [item]."
+      },
+      {
+        "type": "tip",
+        "n": "02",
+        "title": "Write a clear title",
+        "body": "Buyers search first, then scroll.",
+        "prompt": "Write a short listing title for my [item, brand, model, age, condition]."
+      },
+      {
+        "type": "tip",
+        "n": "03",
+        "title": "Describe it honestly",
+        "body": "Mention the flaws. It builds trust.",
+        "prompt": "Write a friendly listing description for my [item]. Mention this flaw honestly: [flaw]."
+      },
+      {
+        "type": "tip",
+        "n": "04",
+        "title": "Set a fair price",
+        "body": "AI can't see today's prices. Compare real listings yourself.",
+        "prompt": "What should I compare before pricing my used [item]? Give me a checklist."
+      },
+      {
+        "type": "tip",
+        "n": "05",
+        "title": "Take better photos",
+        "body": "Your phone camera is enough.",
+        "prompt": "Give me a 6-photo checklist for selling my [item] online."
+      },
+      {
+        "type": "tip",
+        "n": "06",
+        "title": "Reply to buyers",
+        "body": "Quick, polite and firm.",
+        "prompt": "A buyer offered [amount] for my [item] listed at [price]. Write a polite counter-offer."
+      },
+      {
+        "type": "tip",
+        "n": "07",
+        "title": "Stay safe",
+        "body": "You never need your UPI PIN, or a QR code scan, to receive money. Meet buyers in a public place."
+      },
+      {
+        "type": "cta",
+        "title": "Clear space. Make some cash.",
+        "sub": "Save this for your weekend clear-out."
+      }
+    ]
   }
 ]

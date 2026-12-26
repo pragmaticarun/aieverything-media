@@ -455,5 +455,139 @@
         "title": "Send this to someone who <em>hates typing.</em>"
       }
     ]
+  },
+  {
+    "id": "r10-before-you-agree",
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.2,
+        "tag": "⚠️ SMALL PRINT",
+        "tag_bad": true,
+        "title": "You tapped <em>“I&nbsp;agree”</em> without reading. Again.",
+        "sub": "Let AI read it first."
+      },
+      {
+        "type": "step",
+        "dur": 2.2,
+        "n": "1",
+        "title": "Copy the terms",
+        "sub": "Or just the payment and cancel part."
+      },
+      {
+        "type": "chat",
+        "dur": 5.6,
+        "label": "2. Paste it and ask",
+        "user": "Summarise these terms. Flag auto-renewals, hidden fees, cancel rules and data sharing.",
+        "ai": [
+          "⚠️ Renews every month",
+          "⚠️ Cancel 7 days before renewal",
+          "⚠️ Shares data with partners",
+          "✅ Refund within 14 days"
+        ],
+        "note": "Example answer"
+      },
+      {
+        "type": "big",
+        "dur": 2.6,
+        "title": "AI can miss things. <em>Read the cancel part yourself.</em>"
+      },
+      {
+        "type": "cta",
+        "dur": 2.6,
+        "title": "Send this to someone who <em>never reads the T&amp;Cs.</em>"
+      }
+    ]
+  },
+  {
+    "id": "r11-check-my-english",
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.2,
+        "tag": "✍️ BEFORE YOU SEND",
+        "title": "Not sure your English <em>is right?</em>",
+        "sub": "Don't guess. Ask AI to check it."
+      },
+      {
+        "type": "chat",
+        "dur": 6.2,
+        "label": "Paste your message + this",
+        "user": "Fix my grammar, keep my words, explain each change: “I am waiting your reply since Monday.”",
+        "ai": [
+          "✅ I have been waiting for your reply since Monday.",
+          "• “since Monday” needs “have been”",
+          "• “wait” needs “for”"
+        ],
+        "note": "Example answer"
+      },
+      {
+        "type": "step",
+        "dur": 2.2,
+        "n": "+",
+        "title": "Add a tone",
+        "sub": "“Make it polite and professional.”"
+      },
+      {
+        "type": "big",
+        "dur": 2.6,
+        "title": "Read the changes. <em>That's how you learn.</em>",
+        "sub": "Works in ChatGPT, Gemini, Claude and more."
+      },
+      {
+        "type": "cta",
+        "dur": 2.6,
+        "title": "Save this for your <em>next important email.</em>"
+      }
+    ]
+  },
+  {
+    "id": "r12-short-answers",
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.2,
+        "tag": "⏱️ ONE-LINE FIX",
+        "title": "AI wrote you an essay. <em>You wanted a list.</em>"
+      },
+      {
+        "type": "chat",
+        "dur": 4.4,
+        "bad": true,
+        "label": "What you asked",
+        "user": "What should I pack for a 2-day work trip?",
+        "ai": [
+          "Great question! What you pack",
+          "for a work trip depends on",
+          "many factors, such as the",
+          "weather, the dress code..."
+        ],
+        "note": "😴 Too long"
+      },
+      {
+        "type": "big",
+        "dur": 1.8,
+        "title": "Add <em>one line:</em>"
+      },
+      {
+        "type": "chat",
+        "dur": 4.8,
+        "label": "Try this",
+        "user": "What should I pack for a 2-day work trip? Answer in 5 short bullet points.",
+        "ai": [
+          "• 2 work outfits",
+          "• Laptop and charger",
+          "• Toiletries",
+          "• ID and wallet",
+          "• Comfy shoes"
+        ],
+        "note": "✅ Short and useful"
+      },
+      {
+        "type": "cta",
+        "dur": 2.4,
+        "title": "Send this to someone who <em>hates long answers.</em>"
+      }
+    ]
   }
 ]
