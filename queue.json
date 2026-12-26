@@ -717,14 +717,17 @@
     "media": [
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/course-post/01.jpg"
     ],
-    "status": "scheduled",
+    "status": "posted",
     "publish_by": "its own one-off scheduled task at the slot time, Instagram only (not the daily 7:17 PM task)",
     "is_ai_generated": false,
     "approved": "Approved by Arun in chat on 2026-12-25 (\"Schedule it\")",
     "fb_status": "scheduled",
     "fb_scheduled_for": "2026-12-26T12:30:00+05:30",
     "fb_post_id": "1478936471974893_122116739721565031",
-    "fb_note": "Scheduled natively on the Facebook Page on 2026-12-25; the Instagram run must not post to Facebook"
+    "fb_note": "Scheduled natively on the Facebook Page on 2026-12-25; the Instagram run must not post to Facebook",
+    "posted_at": "2026-12-26T14:17:34+05:30",
+    "media_id": "17999696121078140",
+    "permalink": "https://www.instagram.com/p/DhZ9T4tCGbj/"
   },
   {
     "slot": "2026-12-26T19:30:00+05:30",
