@@ -788,10 +788,14 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia4-what-it-remembers/05.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w52/inside-ai-agent/ia4-what-it-remembers/06.jpg"
     ],
-    "status": "scheduled",
+    "status": "posted",
     "publish_by": "its own one-off scheduled task at the slot time once approved (not the daily 7:17 PM task)",
     "is_ai_generated": false,
-    "approved": "Approved by Arun in chat on 2026-12-18 (\"Yes schedule all 9 parts\")"
+    "approved": "Approved by Arun in chat on 2026-12-18 (\"Yes schedule all 9 parts\")",
+    "posted_at": "2026-12-28T21:00:00+05:30",
+    "media_id": "18085590725398316",
+    "fb_post_id": "1478936471974893_122117992071565031",
+    "permalink": "https://www.instagram.com/p/Dhf1BbxFMo_/"
   },
   {
     "slot": "2026-12-30T21:00:00+05:30",
