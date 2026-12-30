@@ -957,9 +957,13 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c14-host-at-home/07.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c14-host-at-home/08.jpg"
     ],
-    "status": "approved",
+    "status": "posted",
     "is_ai_generated": false,
-    "approved": "Approved by Arun in chat on 2026-12-26 (\"Approve week 53\")"
+    "approved": "Approved by Arun in chat on 2026-12-26 (\"Approve week 53\")",
+    "posted_at": "2026-12-30T19:22:21+05:30",
+    "media_id": "18030519110945445",
+    "permalink": "https://www.instagram.com/p/DhkzU4mFArv/",
+    "fb_post_id": "1478936471974893_122118614559565031"
   },
   {
     "slot": "2026-12-31T19:30:00+05:30",
