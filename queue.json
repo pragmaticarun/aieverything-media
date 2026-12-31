@@ -978,13 +978,17 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/r11-check-my-english/reel.mp4"
     ],
     "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/r11-check-my-english/cover.jpg",
-    "status": "approved",
+    "status": "posted",
     "media_pages": [
       "https://pragmaticarun.github.io/aieverything-media/2026-w53/r11-check-my-english/reel.mp4"
     ],
     "thumb_offset_ms": 1500,
     "is_ai_generated": false,
-    "approved": "Approved by Arun in chat on 2026-12-26 (\"Approve week 53\")"
+    "approved": "Approved by Arun in chat on 2026-12-26 (\"Approve week 53\")",
+    "posted_at": "2026-12-31T19:22:16+05:30",
+    "media_id": "18623655670065958",
+    "permalink": "https://www.instagram.com/reel/DhnYAnYhTjA/",
+    "fb_post_id": "1478936471974893_122118965307565031"
   },
   {
     "slot": "2027-01-01T19:30:00+05:30",
