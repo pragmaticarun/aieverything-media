@@ -1006,9 +1006,13 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c15-doctor-visit/08.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2026-w53/c15-doctor-visit/09.jpg"
     ],
-    "status": "approved",
+    "status": "posted",
     "is_ai_generated": false,
-    "approved": "Approved by Arun in chat on 2026-12-26 (\"Approve week 53\")"
+    "approved": "Approved by Arun in chat on 2026-12-26 (\"Approve week 53\")",
+    "posted_at": "2027-01-01T19:21:52+05:30",
+    "media_id": "18137281864691298",
+    "permalink": "https://www.instagram.com/p/Dhp84UqJVV2/",
+    "fb_post_id": "1478936471974893_122119319601565031"
   },
   {
     "slot": "2027-01-02T19:30:00+05:30",
