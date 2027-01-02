@@ -1,122 +1,81 @@
-"""Render faceless Reels (1080x1920, 30fps) from content/reels.json.
+"""Render Reels (1080x1920, 30fps MP4) from content/reels.json. See README.md for the fields.
 
-Each scene is drawn as a few states (text reveals), encoded to one mp4 per
-scene with the concat demuxer, then scenes are joined with -c copy and an
-original synthesized music bed is added.
+Usage: python3 scripts/render_reels.py <reel id> [<reel id> ...]   (no id = every Reel in the file)
+Needs Pillow, numpy and ffmpeg. Several ids are fastest run as separate processes.
+Prints OVERFLOW when a scene has too much text: shorten that scene.
 """
-import json, html, subprocess, sys, os, shutil
+import sys, json, subprocess
 from pathlib import Path
-from playwright.sync_api import sync_playwright
-
-ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "out" / "reels"
-WORK = ROOT / "work" / "reels"
-HANDLE = "@aieverything2027"
-FPS = 30
-ENC = ["-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-r", str(FPS)]
-
-CSS = """
-*{margin:0;padding:0;box-sizing:border-box}
-html,body{width:1080px;height:1920px}
-body{font-family:'DM Sans','Noto Color Emoji',sans-serif;color:#F4F6FB;overflow:hidden;position:relative;
- background:radial-gradient(1300px 1100px at 90% -5%,#2A2470 0%,rgba(42,36,112,0) 60%),
-            radial-gradient(1000px 900px at -15% 105%,#0E3B4A 0%,rgba(14,59,74,0) 60%),#0A0E1F}
-.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:60px 60px}
-.brand{position:absolute;top:150px;left:84px;display:flex;align-items:center;gap:16px;font-weight:700;letter-spacing:.16em;font-size:28px;color:#9AA3C7}
-.dot{width:20px;height:20px;border-radius:50%;background:#D4FF3A;box-shadow:0 0 26px #D4FF3A}
-.stage{position:absolute;left:84px;right:150px;top:260px;bottom:420px;display:flex;flex-direction:column;justify-content:center;gap:44px}
-h1{font-family:'Poppins','Noto Color Emoji';font-weight:800;line-height:1.05;letter-spacing:-.02em}
-h1 em{font-style:normal;color:#D4FF3A}
-.hook h1{font-size:118px}
-.big h1{font-size:104px}
-.sub{font-size:50px;line-height:1.3;color:#C8CEE6;font-weight:500}
-.hidden{visibility:hidden}
-.num{font-family:'Poppins';font-weight:800;font-size:220px;line-height:.9;color:transparent;-webkit-text-stroke:4px #8B7CFF}
-.step h1{font-size:96px}
-.label{align-self:flex-start;font-weight:700;font-size:46px;padding:12px 26px;border-radius:999px;background:#D4FF3A;color:#0A0E1F}
-.label.bad{background:#FF6B6B;color:#1A0A0A}
-.bubble{font-size:50px;line-height:1.4;padding:30px 36px;border-radius:34px;max-width:100%}
-.user{align-self:flex-end;background:#8B7CFF;color:#0A0E1F;font-weight:600;border-bottom-right-radius:10px;min-height:118px}
-.ai{align-self:flex-start;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.12);border-bottom-left-radius:10px;min-width:60%}
-.ai div{margin:4px 0}
-.typing{font-size:70px;letter-spacing:.2em;color:#9AA3C7;line-height:1}
-.note{font-size:52px;font-weight:700;color:#D4FF3A}
-.note.bad{color:#FF8E8E}
-.cursor{display:inline-block;width:4px;height:52px;background:#0A0E1F;vertical-align:-6px;margin-left:4px}
-.follow{align-self:flex-start;background:#D4FF3A;color:#0A0E1F;border-radius:26px;padding:30px 40px;font-family:'Poppins';font-weight:800;font-size:50px}
-.cta h1{font-size:104px;line-height:1.1}
-.cta .small{font-size:40px;color:#9AA3C7}
-"""
-
-def page(cls, inner):
-    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head>'
-            f'<body class="{cls}"><div class="grid"></div><div class="brand"><div class="dot"></div>AI EVERYTHING</div>'
-            f'<div class="stage">{inner}</div></body></html>')
-
-def vis(show):
-    return "" if show else " hidden"
-
-def states(sc):
-    """Return list of (html, seconds) for one scene."""
-    t, d = sc["type"], sc["dur"]
-    sub = sc.get("sub", "")
-    out = []
-    if t in ("hook", "big"):
-        reveal = 0.7
-        def h(show_sub):
-            s = f'<div class="sub{vis(show_sub)}">{html.escape(sub)}</div>' if sub else ""
-            # optional pill above the title, e.g. "⚠️ SCAM ALERT" (visible from frame 0)
-            tag = f'<div class="label{" bad" if sc.get("tag_bad") else ""}">{html.escape(sc["tag"])}</div>' if sc.get("tag") else ""
-            return page(t, f'{tag}<h1>{sc["title"]}</h1>{s}')
-        if sub:
-            out += [(h(False), reveal), (h(True), d - reveal)]
-        else:
-            out += [(h(False), d)]
-    elif t == "step":
-        reveal = 0.6
-        def h(show_sub):
-            return page("step", f'<div class="num">{sc["n"]}</div><h1>{html.escape(sc["title"])}</h1>'
-                                f'<div class="sub{vis(show_sub)}">{html.escape(sub)}</div>')
-        out += [(h(False), reveal), (h(True), d - reveal)]
-    elif t == "chat":
-        bad = sc.get("bad", False)
-        label = f'<div class="label{" bad" if bad else ""}">{html.escape(sc["label"])}</div>'
-        user_full = sc["user"]
-        def h(user_txt, cursor, ai_mode, ai_n, note):
-            u = f'<div class="bubble user">{html.escape(user_txt)}{"<span class=cursor></span>" if cursor else ""}</div>'
-            if ai_mode == "none":
-                a = '<div class="bubble ai hidden"><div>&nbsp;</div></div>'
-            elif ai_mode == "dots":
-                a = '<div class="bubble ai"><div class="typing">•••</div></div>'
-            else:
-                lines = "".join(f'<div{"" if i < ai_n else " class=hidden"}>{html.escape(l)}</div>' for i, l in enumerate(sc["ai"]))
-                a = f'<div class="bubble ai">{lines}</div>'
-            n = f'<div class="note{" bad" if bad else ""}{vis(note)}">{html.escape(sc["note"])}</div>'
-            return page("chat", label + u + a + n)
-        used = 0.0
-        chunks = 6
-        words = user_full.split(" ")
-        for k in range(1, chunks + 1):
-            txt = " ".join(words[: max(1, round(len(words) * k / chunks))])
-            out.append((h(txt, True, "none", 0, False), 0.18)); used += 0.18
-        out.append((h(user_full, False, "dots", 0, False), 0.5)); used += 0.5
-        for i in range(1, len(sc["ai"]) + 1):
-            out.append((h(user_full, False, "lines", i, False), 0.32)); used += 0.32
-        out.append((h(user_full, False, "lines", len(sc["ai"]), True), max(0.8, d - used)))
-    elif t == "cta":
-        def h(show):
-            return page("cta", f'<h1>{sc["title"]}</h1><div class="follow{vis(show)}">Follow {HANDLE}</div>'
-                               f'<div class="small{vis(show)}">Save · Share · Follow</div>')
-        out += [(h(False), 0.5), (h(True), d - 0.5)]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from look import *
+ROOT=Path(__file__).resolve().parent.parent
+W,H=1080,1920; L=84; MW=1080-84-150; FPS=30; TOP,BOT=250,1500  # text stays clear of Instagram's own buttons
+def ease(t):  # back-out pop
+    t=max(0,min(1,t)); c=1.70158*1.15; return 1+(c+1)*(t-1)**3+c*(t-1)**2
+def bubble(txts,fillc,name='dm',size=50,w=600,wd=MW,tail='r'):
+    ims=[text_block(fix(t),name,size,wd-76,ink(fillc),1.34,w) for t in txts]; iw=max(i.width for i in ims); h=sum(i.height for i in ims)+8*(len(ims)-1)
+    return ims,(iw+76,h+60)
+def scene(sc,k,style,pal):
+    """returns bg, list of (layer,x,y,t0,t1,anim)"""
+    c=pal[k%len(pal)]; kk=ink(c); hl=HL if cr(HL,c)>1.5 else WHITE; b=bg(W,H,c,style,k+3); brand(b,c,150,L); els=[]
+    def stack(items,gap,top=TOP,bot=BOT):
+        h=sum(i[0].height for i in items)+gap*(len(items)-1); y=top+max(0,(bot-top-h)//2)
+        if y+h>bot+15: print('OVERFLOW scene',k+1,y+h)
+        for im,x,t0,an in items: els.append((im,x,y,t0,99,an)); y+=im.height+gap
+    em=lambda s,rot=-7: emoji(sc.get('emoji') or print('no emoji set: scene',k+1) or 'sparkles',s,rot,13); t=sc['type']
+    if t=='hook':
+        e=em(480); stack([(e,(W-e.width)//2+110,-1,'bob'),(shadowed(pill(fix(sc.get('tag') or 'AI TIP'),40,hl,pad=(34,16),border=INK),8),L,-1,'s'),(title_block(marked(sc['title']),112,MW+20,kk,hl),L-15,-1,'s')],26)
+    elif t=='chat':
+        e=em(230,6); lab=shadowed(pill(fix(sc['label']),42,hl,pad=(30,14),border=INK),8); head=Image.new('RGBA',(W,e.height)); 
+        words=fix(sc['user']).split(' '); full=text_block(fix(sc['user']),'dm',50,MW-76,INK,1.34,600); uw,uh=MW,full.height+60
+        box=shadowed(rr((uw,uh),40,WHITE,INK,6),12); ims,(aw,ah)=bubble(sc['ai'],INK,wd=MW,size=56 if re.search('[\u0900-\u097F]',''.join(sc['ai'])) else 50); aw=max(aw,420)
+        note=text_block(fix(sc['note']),'dm',42,MW,kk,1.3,800)
+        hgt=e.height+10+box.height+34+ah+18+note.height; y=TOP+max(0,(BOT-TOP-hgt)//2)
+        if y+hgt>BOT: print('OVERFLOW chat',y+hgt)
+        els+= [(e,W-150-e.width,y,0,99,'pop'),(lab,L,y+e.height-lab.height-16,0,99,'pop')]; y+=e.height+10; els.append((box,L,y,.12,99,'pop'))
+        # typewriter: reveal words on the final wrapped layout
+        Ls=wrap(fix(sc['user']),'dm',50,MW-76,600); tot=sum(len(l.split(' ')) for l in Ls); steps=12; T0,T1=.35,1.75
+        for s in range(1,steps+1):
+            n=round(tot*s/steps); im=Image.new('RGBA',full.size); d=ImageDraw.Draw(im); q=0
+            for i,l in enumerate(Ls):
+                ws=l.split(' '); part=' '.join(ws[:max(0,n-q)]); q+=len(ws)
+                if part: dt(d,2,i*50*1.34+50*(.67+.36),part,'dm',50,INK,600)
+            t0=T0+(T1-T0)*(s-1)/steps; t1=T0+(T1-T0)*s/steps if s<steps else 99; els.append((im,L+36,y+30,t0,t1,'none'))
+        y+=box.height+34; dots=rr((190,100),40,INK)
+        for j in range(3): ImageDraw.Draw(dots).ellipse((46+j*36,40,66+j*36,60),fill=WHITE)
+        els.append((dots,L,y,1.9,2.4,'pop')); els.append((rr((aw,ah),40,INK),L,y,2.4,99,'pop')); yy=y+30
+        for j,im in enumerate(ims): els.append((im,L+36,yy,2.5+j*.4,99,'slide')); yy+=im.height+8
+        els.append((note,L+4,y+ah+18,2.5+len(ims)*.4,99,'slide'))
+    elif t=='step':
+        e=em(400); n=Image.new('RGBA',(170,170)); n.alpha_composite(rr((170,170),85,hl,INK,7)); ImageDraw.Draw(n).text((85,119),str(int(sc['n'])),font=font('pop',98),fill=INK,anchor='ms')
+        stack([(e,(W-e.width)//2+120,0,'bob'),(shadowed(n,10),L,.1,'pop'),(title_block(fix(sc['title']),104,MW+20,kk,hl),L-14,.2,'slide'),(text_block(fix(sc['sub']),'dm',54,MW,kk,1.3,600),L,.5,'slide')],22)
+    elif t=='big':
+        sub=sc.get('sub'); e=em(420,8); it=[(e,(W-e.width)//2+120,0,'bob'),(title_block(marked(sc['title']),100,MW+20,kk,hl),L-14,.12,'slide')]
+        if sub: it.append((text_block(fix(sub),'dm',56,MW,kk,1.3,700),L,.5,'slide'))
+        stack(it,30)
     else:
-        raise ValueError(t)
-    return out
-
-def run(cmd):
-    r = subprocess.run(cmd, capture_output=True, text=True)
-    if r.returncode != 0:
-        print(r.stderr[-2000:], file=sys.stderr); raise SystemExit(1)
-
+        e=em(290); stack([(e,(W-e.width)//2+150,0,'bob'),(title_block(marked(sc['title']),92,MW+20,kk,hl),L-14,.08,'slide'),(button(CTA[0],62,HL,pad=(54,38)),L,.35,'pulse'),(pill(CTA[1],52,WHITE,pad=(38,16),border=INK),L,.5,'slide'),(text_block(CTA[2],'dm',42,MW,kk,1.3,700),L,.6,'slide'),(text_block('Follow @aieverything2027','dm',42,MW,kk,1.3,800),L,.7,'slide')],20)
+    return b,els
+def draw(b,els,t):
+    im=b.copy()
+    for l,x,y,t0,t1,an in els:
+        if t<t0 or t>=t1: continue
+        u=t-t0
+        if an in('pop','bob','pulse'):
+            s=1.0 if t0<0 else ease(u/.3); 
+            if an=='pulse' and u>.6: s=1+.035*math.sin((u-.6)*2*math.pi*1.25)
+            dy=math.sin(t*2*math.pi*.55)*12 if an=='bob' else 0
+            if s<=.05: continue
+            if abs(s-1)>.002:
+                z=l.resize((max(1,round(l.width*s)),max(1,round(l.height*s))),Image.BILINEAR); px,py=x+(l.width-z.width)/2,y+(l.height-z.height)/2+dy
+            else: z,px,py=l,x,y+dy
+            X,Y=int(px),int(py); cx,cy=max(0,-X),max(0,-Y); im.alpha_composite(z,(max(0,X),max(0,Y)),(cx,cy))
+        elif an=='slide':
+            p=min(1,u/.25); q=1-(1-p)**3; z=l
+            if p<1: z=l.copy(); z.putalpha(l.getchannel('A').point(lambda v:int(v*q)))
+            im.alpha_composite(z,(int(x),int(y+(1-q)*50)))
+        else: im.alpha_composite(l,(int(x),int(y)))
+    return im.convert('RGB')
 def make_music(path, seconds):
     """Original, royalty-free soft beat (numpy synthesis): pad chords, kick, hats."""
     import numpy as np, wave
@@ -147,53 +106,26 @@ def make_music(path, seconds):
     pcm = (out * 32767).astype("<i2")
     with wave.open(str(path), "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(pcm.tobytes())
-
-def build(reel, pg, preview_only=False):
-    rid = reel["id"]; wd = WORK / rid
-    shutil.rmtree(wd, ignore_errors=True); wd.mkdir(parents=True)
-    scene_files = []
-    for si, sc in enumerate(reel["scenes"]):
-        st = states(sc)
-        lst = wd / f"s{si:02d}.txt"
-        lines = []
-        for k, (h, sec) in enumerate(st):
-            img = wd / f"s{si:02d}_{k:02d}.jpg"
-            pg.set_content(h, wait_until="networkidle")
-            pg.screenshot(path=str(img), type="jpeg", quality=92)
-            lines.append(f"file '{img.name}'\nduration {sec:.3f}")
-        if preview_only:
-            continue
-        lines.append(f"file '{img.name}'")  # concat demuxer: repeat last frame
-        lst.write_text("\n".join(lines) + "\n")
-        tmp = wd / f"s{si:02d}.tmp.mp4"; fin = wd / f"s{si:02d}.mp4"
-        total = sum(s for _, s in st)
-        run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-vf", f"fps={FPS},format=yuv420p",
-             "-t", f"{total:.3f}", *ENC, str(tmp)])
-        tmp.rename(fin); scene_files.append(fin)
-    if preview_only:
-        return
-    cl = wd / "scenes.txt"; cl.write_text("".join(f"file '{f.name}'\n" for f in scene_files))
-    silent = wd / "silent.mp4"
-    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(cl), "-c", "copy", str(silent)])
-    dur = sum(s["dur"] for s in reel["scenes"])
-    music = wd / "music.wav"; make_music(music, dur)
-    OUT.mkdir(parents=True, exist_ok=True)
-    tmp = OUT / f"{rid}.tmp.mp4"
-    run(["ffmpeg", "-y", "-i", str(silent), "-i", str(music), "-map", "0:v", "-map", "1:a", "-c:v", "copy",
-         "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-shortest", "-movflags", "+faststart", str(tmp)])
-    tmp.rename(OUT / f"{rid}.mp4")
-    print("built", rid, f"{dur:.1f}s")
-
-def main():
-    preview = "--preview" in sys.argv
-    only = [a for a in sys.argv[1:] if not a.startswith("--")]
-    reels = json.loads((ROOT / "content" / "reels.json").read_text())
-    with sync_playwright() as p:
-        b = p.chromium.launch(); pg = b.new_page(viewport={"width": 1080, "height": 1920})
-        for r in reels:
-            if only and r["id"] not in only: continue
-            build(r, pg, preview)
-        b.close()
-
-if __name__ == "__main__":
-    main()
+def build(reel,index):
+    rid=reel['id']; style,pal=theme(reel,index); d=ROOT/'out'/'reels'/rid; d.mkdir(parents=True,exist_ok=True); total=sum(s['dur'] for s in reel['scenes']); make_music(d/'music.wav',total)
+    p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',str(d/'music.wav'),'-map','0:v','-map','1:a',
+        '-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf','19','-preset','veryfast','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv',
+        '-c:a','aac','-b:a','128k','-ar','44100','-t',f'{total:.3f}','-movflags','+faststart',str(d/'reel.mp4')],stdin=subprocess.PIPE)
+    prev=None; f=0
+    for k,sc in enumerate(reel['scenes']):
+        b,els=scene(sc,k,style,pal); n=round(sc['dur']*FPS)
+        for i in range(n):
+            im=draw(b,els,i/FPS)
+            if prev is not None and i<7:  # the next scene slides over the last one
+                q=1-(1-(i+1)/8)**3; o=prev.copy(); o.paste(im,(int(W*(1-q)),0)); im=o
+            p.stdin.write(im.tobytes()); f+=1
+            if f==46: im.save(d/'cover.jpg','JPEG',quality=92)  # 1.5 s, same as thumb_offset_ms
+        prev=draw(b,els,(n-1)/FPS)
+    p.stdin.close()
+    if p.wait(): raise SystemExit(f'ffmpeg failed on {rid}')
+    (d/'music.wav').unlink(); print('built',rid,f'{total:.1f}s')
+if __name__=='__main__':
+    data=json.loads((ROOT/'content'/'reels.json').read_text()); only=sys.argv[1:]
+    for o in only: assert any(r['id']==o for r in data),f'no Reel {o}'
+    for index,reel in enumerate(data):
+        if not only or reel['id'] in only: build(reel,index)

@@ -595,105 +595,118 @@
     "scenes": [
       {
         "type": "hook",
-        "dur": 2.0,
-        "tag": "⚠️ BEFORE YOU TRUST IT",
-        "tag_bad": true,
-        "title": "AI sounds sure. <em>It can still be wrong.</em>"
+        "dur": 2,
+        "tag": "BEFORE YOU TRUST IT",
+        "title": "AI sounds sure. *It can still be wrong.*",
+        "emoji": "robot"
       },
       {
         "type": "chat",
         "dur": 5.6,
-        "label": "Add this after any answer",
+        "label": "Ask this after any answer",
         "user": "Which parts of your answer are you least sure about? What should I double-check?",
         "ai": [
           "• Train timings can change",
           "• Check the ticket price on the official site",
-          "• The route itself is reliable"
+          "• Holiday trains may differ"
         ],
-        "note": "Example answer"
+        "note": "Example answer",
+        "emoji": "think"
       },
       {
         "type": "step",
         "dur": 2.6,
         "n": "1",
         "title": "Check those parts",
-        "sub": "On the official site or the original document."
+        "sub": "On the official site or the original document.",
+        "emoji": "mag"
       },
       {
         "type": "step",
         "dur": 2.6,
         "n": "2",
         "title": "Ask where to check",
-        "sub": "“Where can I check this myself?”"
+        "sub": "“Where can I check this myself?”",
+        "emoji": "link"
       },
       {
         "type": "big",
-        "dur": 2.8,
-        "title": "The more it matters, <em>the more you check.</em>",
-        "sub": "Money, health, legal, dates."
+        "dur": 2.6,
+        "title": "The more it matters, *the more you check.*",
+        "sub": "Money, health, legal, dates.",
+        "emoji": "warn"
       },
       {
         "type": "cta",
-        "dur": 2.4,
-        "title": "Send this to someone who <em>trusts AI too much.</em>"
+        "dur": 2.6,
+        "title": "Send this to someone who *trusts AI too much.*",
+        "emoji": "wink"
       }
-    ]
+    ],
+    "style": "rays"
   },
   {
     "id": "r14-practise-first",
     "scenes": [
       {
         "type": "hook",
-        "dur": 2.0,
-        "tag": "🎭 PRACTISE FIRST",
-        "title": "Dreading a tough talk? <em>Rehearse it with AI.</em>"
+        "dur": 2,
+        "tag": "PRACTISE FIRST",
+        "title": "Dreading a tough talk? *Rehearse it with AI.*",
+        "emoji": "masks"
       },
       {
         "type": "chat",
-        "dur": 6.0,
+        "dur": 6,
         "label": "Try this",
         "user": "Pretend to be my landlord. I'll ask for my deposit back. Push back a little, then give me feedback.",
         "ai": [
-          "🏠 “There's some damage",
-          "to the walls, you know…”",
+          "“There's some damage to the walls, you know…”",
           "Your turn. What do you say?"
         ],
-        "note": "Example chat"
+        "note": "Example chat",
+        "emoji": "house"
       },
       {
         "type": "step",
         "dur": 2.4,
         "n": "1",
         "title": "Reply like it's real",
-        "sub": "Type it, or just say it out loud."
+        "sub": "Type it, or just say it out loud.",
+        "emoji": "chat"
       },
       {
         "type": "step",
         "dur": 2.6,
         "n": "2",
         "title": "Ask for feedback",
-        "sub": "“What did I do well? What should I say differently?”"
+        "sub": "“What did I do well? What should I say differently?”",
+        "emoji": "notes"
       },
       {
         "type": "big",
-        "dur": 2.6,
-        "title": "Works for a <em>raise, refund, interview or apology.</em>"
+        "dur": 2.4,
+        "title": "Works for a *raise, refund, interview or apology.*",
+        "emoji": "muscle"
       },
       {
         "type": "cta",
-        "dur": 2.4,
-        "title": "Save this for your <em>next hard conversation.</em>"
+        "dur": 2.6,
+        "title": "Send this to someone *dreading a tough talk.*",
+        "emoji": "sweat"
       }
-    ]
+    ],
+    "style": "stripes"
   },
   {
     "id": "r15-your-language",
     "scenes": [
       {
         "type": "hook",
-        "dur": 2.0,
-        "tag": "🗣️ SHARE WITH FAMILY",
-        "title": "AI speaks <em>your language.</em>"
+        "dur": 2,
+        "tag": "SHARE WITH FAMILY",
+        "title": "AI speaks *your language.*",
+        "emoji": "speech"
       },
       {
         "type": "chat",
@@ -702,35 +715,41 @@
         "user": "Translate into simple Hindi for my grandmother: “We'll visit on Sunday at 11. Don't cook, we'll bring lunch.”",
         "ai": [
           "“हम रविवार को 11 बजे आएँगे।",
-          "खाना मत बनाना,",
-          "हम लंच लेकर आएँगे।”"
+          "खाना मत बनाइएगा,",
+          "हम दोपहर का खाना लेकर आएँगे।”"
         ],
-        "note": "Example answer"
+        "note": "Example answer",
+        "emoji": "grandma"
       },
       {
         "type": "step",
         "dur": 2.6,
         "n": "1",
         "title": "Ask in any language",
-        "sub": "Hindi, Tamil, Bengali and many more."
+        "sub": "Hindi, Tamil, Bengali and many more.",
+        "emoji": "globe"
       },
       {
         "type": "step",
         "dur": 2.4,
         "n": "2",
         "title": "Ask for easy words",
-        "sub": "“Use simple, everyday words.”"
+        "sub": "“Use simple, everyday words.”",
+        "emoji": "smile"
       },
       {
         "type": "big",
-        "dur": 2.8,
-        "title": "Important message? <em>Check it with a fluent speaker.</em>"
+        "dur": 2.6,
+        "title": "Important message? *Check it with a fluent speaker.*",
+        "emoji": "check"
       },
       {
         "type": "cta",
-        "dur": 2.4,
-        "title": "Send this to someone who <em>loves their language.</em>"
+        "dur": 2.6,
+        "title": "Send this to someone who *loves their language.*",
+        "emoji": "heart"
       }
-    ]
+    ],
+    "style": "confetti"
   }
 ]

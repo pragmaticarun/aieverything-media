@@ -965,64 +965,74 @@
       {
         "type": "cover",
         "kicker": "MESSAGES",
-        "title": "Say no without feeling guilty.",
-        "sub": "7 copy-paste prompts for saying no kindly 👉"
+        "title": "Say no without feeling *guilty.*",
+        "sub": "7 copy-paste prompts for saying no kindly 👉",
+        "emoji": "no"
       },
       {
         "type": "tip",
         "n": "01",
         "title": "Extra work",
         "body": "Protect your time without sounding lazy.",
-        "prompt": "Help me politely say no to extra work from my manager. Mention what I'm already working on."
+        "prompt": "Help me politely say no to extra work from my manager. Mention what I'm already working on.",
+        "emoji": "laptop"
       },
       {
         "type": "tip",
         "n": "02",
         "title": "An invitation",
         "body": "Warm and short. No long excuses.",
-        "prompt": "Write a warm message saying I can't come to [event]. Keep it short and don't over-explain."
+        "prompt": "Write a warm message saying I can't come to [event]. Keep it short and don't over-explain.",
+        "emoji": "party"
       },
       {
         "type": "tip",
         "n": "03",
         "title": "Lending money",
         "body": "Firm and kind at the same time.",
-        "prompt": "Help me say no to lending money to [relation] without hurting our relationship."
+        "prompt": "Help me say no to lending money to [relation] without hurting our relationship.",
+        "emoji": "money"
       },
       {
         "type": "tip",
         "n": "04",
         "title": "A sales call",
         "body": "Short, polite and final.",
-        "prompt": "Give me one polite line to end a sales call and stop the follow-ups."
+        "prompt": "Give me one polite line to end a sales call and stop the follow-ups.",
+        "emoji": "phone"
       },
       {
         "type": "tip",
         "n": "05",
         "title": "A family favour",
         "body": "Offer something smaller, if you want to.",
-        "prompt": "Help me say I can't do this favour this weekend, and offer a smaller way to help."
+        "prompt": "Help me say I can't do this favour this weekend, and offer a smaller way to help.",
+        "emoji": "heart"
       },
       {
         "type": "tip",
         "n": "06",
         "title": "Not now, maybe later",
         "body": "For a no that isn't forever.",
-        "prompt": "Rewrite this to say 'not this month, maybe later': [your message]"
+        "prompt": "Rewrite this to say 'not this month, maybe later': [your message]",
+        "emoji": "clock"
       },
       {
         "type": "tip",
         "n": "07",
         "title": "Check the tone",
         "body": "Make sure it doesn't sound rude.",
-        "prompt": "Does my message sound rude, guilty or unclear? Fix it and keep it short: [message]"
+        "prompt": "Does my message sound rude, guilty or unclear? Fix it and keep it short: [message]",
+        "emoji": "chat"
       },
       {
         "type": "cta",
-        "title": "Your time is yours.",
-        "sub": "Save this for the next time you need to say no."
+        "title": "Your time is *yours.*",
+        "sub": "Send this to a friend who can't say no.",
+        "emoji": "smile"
       }
-    ]
+    ],
+    "style": "blobs"
   },
   {
     "id": "c18-check-before-forward",
@@ -1030,55 +1040,64 @@
       {
         "type": "cover",
         "kicker": "BEFORE YOU FORWARD",
-        "title": "Is that viral message actually true?",
-        "sub": "6 ways to check it, with AI's help 👉"
+        "title": "Is that viral message *actually true?*",
+        "sub": "6 ways to check it, with AI's help 👉",
+        "emoji": "siren"
       },
       {
         "type": "tip",
         "n": "01",
         "title": "Slow down",
         "body": "Shocking, urgent, 'forward to everyone'. That's built to make you act fast.",
-        "prompt": "Does this message use tricks to make people panic or forward it? Point them out: [message]"
+        "prompt": "Does this message use tricks to make people panic or forward it? Point them out: [message]",
+        "emoji": "hand"
       },
       {
         "type": "tip",
         "n": "02",
         "title": "Ask what to check",
         "body": "AI can get news wrong. But it can tell you what to look for.",
-        "prompt": "Which claims in this message should I verify, and where can I check each one?"
+        "prompt": "Which claims in this message should I verify, and where can I check each one?",
+        "emoji": "robot"
       },
       {
         "type": "tip",
         "n": "03",
         "title": "Look for real sources",
         "body": "Use an AI tool that shows links, like Perplexity. Then open them.",
-        "prompt": "Is this claim true? Show me reliable sources I can open myself: [claim]"
+        "prompt": "Is this claim true? Show me reliable sources I can open myself: [claim]",
+        "emoji": "link"
       },
       {
         "type": "tip",
         "n": "04",
         "title": "Check the photo",
-        "body": "Search the image with Google Lens to see where it appeared before. Old photos often come back with new stories."
+        "body": "Search the image with Google Lens to see where it appeared before. Old photos often come back with new stories.",
+        "emoji": "camera"
       },
       {
         "type": "tip",
         "n": "05",
         "title": "Search for a fact check",
-        "body": "Search the main claim plus the words 'fact check'. Old rumours get shared again and again."
+        "body": "Search the main claim plus the words 'fact check'. Old rumours get shared again and again.",
+        "emoji": "newspaper"
       },
       {
         "type": "tip",
         "n": "06",
         "title": "Reply kindly",
         "body": "Correct it without starting a fight.",
-        "prompt": "Help me write a kind, short reply to my family group saying this message may not be true."
+        "prompt": "Help me write a kind, short reply to my family group saying this message may not be true.",
+        "emoji": "pray"
       },
       {
         "type": "cta",
-        "title": "Check first. Forward later.",
-        "sub": "Send this to your family group 😉"
+        "title": "Check first. *Forward later.*",
+        "sub": "Send this to your family group.",
+        "emoji": "mag"
       }
-    ]
+    ],
+    "style": "dots"
   },
   {
     "id": "c19-trip-planner",
@@ -1086,64 +1105,74 @@
       {
         "type": "cover",
         "kicker": "TRAVEL",
-        "title": "Plan your next trip with AI.",
-        "sub": "7 prompts from idea to packed bag 👉"
+        "title": "Plan your next trip *with AI.*",
+        "sub": "7 prompts from idea to packed bag 👉",
+        "emoji": "plane"
       },
       {
         "type": "tip",
         "n": "01",
         "title": "Pick a place",
         "body": "Say what you enjoy, not where to go.",
-        "prompt": "Suggest 3 weekend trips within 5 hours of [city] for a family who loves food and walking."
+        "prompt": "Suggest 3 weekend trips within 5 hours of [city] for a family who loves food and walking.",
+        "emoji": "map"
       },
       {
         "type": "tip",
         "n": "02",
         "title": "Build the plan",
         "body": "Day by day, with breaks built in.",
-        "prompt": "Make a relaxed 3-day plan for [place]. Max 3 things a day, with rest time."
+        "prompt": "Make a relaxed 3-day plan for [place]. Max 3 things a day, with rest time.",
+        "emoji": "sun"
       },
       {
         "type": "tip",
         "n": "03",
         "title": "Set a budget",
         "body": "Let AI build the table. You fill in real prices.",
-        "prompt": "Make a budget table I can fill in: travel, stay, food, tickets and extras."
+        "prompt": "Make a budget table I can fill in: travel, stay, food, tickets and extras.",
+        "emoji": "coin"
       },
       {
         "type": "tip",
         "n": "04",
         "title": "Pack smart",
         "body": "No more forgotten chargers.",
-        "prompt": "Make a packing checklist for 3 days in [place] in [month] for [who's going]."
+        "prompt": "Make a packing checklist for 3 days in [place] in [month] for [who's going].",
+        "emoji": "bag"
       },
       {
         "type": "tip",
         "n": "05",
         "title": "Learn a few phrases",
         "body": "For places where people speak another language.",
-        "prompt": "Teach me 10 useful travel phrases in [language], with how to say them."
+        "prompt": "Teach me 10 useful travel phrases in [language], with how to say them.",
+        "emoji": "speech"
       },
       {
         "type": "tip",
         "n": "06",
         "title": "Plan B for rain",
         "body": "Have a backup ready.",
-        "prompt": "Give me 3 indoor things to do in [place] if it rains."
+        "prompt": "Give me 3 indoor things to do in [place] if it rains.",
+        "emoji": "umbrella"
       },
       {
         "type": "tip",
         "n": "07",
         "title": "Check before booking",
         "body": "AI can be out of date. Confirm on official sites.",
-        "prompt": "List everything in this plan I should confirm before I book."
+        "prompt": "List everything in this plan I should confirm before I book.",
+        "emoji": "ticket"
       },
       {
         "type": "cta",
-        "title": "Save this for your next trip.",
-        "sub": "Works in ChatGPT, Gemini, Claude and more."
+        "title": "Save this for your *next trip.*",
+        "sub": "Works in ChatGPT, Gemini, Claude and more.",
+        "emoji": "beach"
       }
-    ]
+    ],
+    "style": "waves"
   },
   {
     "id": "c20-week-of-dinners",
@@ -1151,56 +1180,65 @@
       {
         "type": "cover",
         "kicker": "SUNDAY PLAN",
-        "title": "Plan a whole week of dinners with AI.",
-        "sub": "6 prompts for less stress at 7 pm 👉"
+        "title": "Plan a whole week of dinners *with AI.*",
+        "sub": "6 prompts for less stress at 7 pm 👉",
+        "emoji": "pot"
       },
       {
         "type": "tip",
         "n": "01",
         "title": "Use what you have",
         "body": "List what's in your fridge, or snap a photo.",
-        "prompt": "Here's what I have: [list]. Plan 5 simple dinners that use as much of it as possible."
+        "prompt": "Here's what I have: [list]. Plan 7 simple dinners that use as much of it as possible.",
+        "emoji": "carrot"
       },
       {
         "type": "tip",
         "n": "02",
         "title": "Set your rules",
         "body": "Time, budget, taste and allergies. Say it up front.",
-        "prompt": "Each dinner must take under 30 minutes, be vegetarian and not too spicy for kids."
+        "prompt": "Each dinner must take under 30 minutes, be vegetarian and not too spicy for kids.",
+        "emoji": "clock"
       },
       {
         "type": "tip",
         "n": "03",
         "title": "Get one shopping list",
         "body": "Grouped, so you're in and out fast.",
-        "prompt": "Make one shopping list for these 5 dinners, grouped by section of the shop."
+        "prompt": "Make one shopping list for these 7 dinners, grouped by section of the shop.",
+        "emoji": "cart"
       },
       {
         "type": "tip",
         "n": "04",
         "title": "Cook once, eat twice",
         "body": "Save time on your busiest days.",
-        "prompt": "Which of these dinners can I make extra of for the next day's lunch?"
+        "prompt": "Which of these dinners can I make extra of for the next day's lunch?",
+        "emoji": "bento"
       },
       {
         "type": "tip",
         "n": "05",
         "title": "Swap an ingredient",
         "body": "Missing something? Skip the extra trip.",
-        "prompt": "I don't have [ingredient]. What can I use instead in [dish]?"
+        "prompt": "I don't have [ingredient]. What can I use instead in [dish]?",
+        "emoji": "swap"
       },
       {
         "type": "tip",
         "n": "06",
         "title": "Handle picky eaters",
         "body": "One meal, small tweaks.",
-        "prompt": "How can I make [dish] work for an adult who likes it spicy and a kid who doesn't?"
+        "prompt": "How can I make [dish] work for an adult who likes it spicy and a kid who doesn't?",
+        "emoji": "pepper"
       },
       {
         "type": "cta",
-        "title": "Dinner, sorted for the week.",
-        "sub": "Save this for next Sunday."
+        "title": "Dinner, sorted for *the week.*",
+        "sub": "Save this for next Sunday.",
+        "emoji": "rice"
       }
-    ]
+    ],
+    "style": "check"
   }
 ]

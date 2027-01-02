@@ -1,107 +1,64 @@
-"""Render carousel slides (1080x1350) from content/carousels.json to JPEG."""
-import json, html, sys
-from pathlib import Path
-from playwright.sync_api import sync_playwright
-from PIL import Image
+"""Render carousel slides (1080x1350 JPEG) from content/carousels.json. See README.md for the fields.
 
-ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "out" / "carousels"
-HANDLE = "@aieverything2027"
-
-CSS = """
-* { margin:0; padding:0; box-sizing:border-box; }
-html,body { width:1080px; height:1350px; }
-body {
-  font-family: 'DM Sans', 'Noto Color Emoji', sans-serif; color:#F4F6FB;
-  background: radial-gradient(1200px 900px at 85% -10%, #2A2470 0%, rgba(42,36,112,0) 60%),
-              radial-gradient(900px 700px at -10% 110%, #0E3B4A 0%, rgba(14,59,74,0) 60%),
-              #0A0E1F;
-  position:relative; overflow:hidden;
-}
-.grid { position:absolute; inset:0;
-  background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
-                    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
-  background-size: 60px 60px; }
-.frame { position:absolute; inset:0; padding:96px 88px 120px; display:flex; flex-direction:column; }
-.top { display:flex; justify-content:space-between; align-items:center; font-weight:700; letter-spacing:.14em; font-size:24px; color:#9AA3C7; }
-.brand { display:flex; align-items:center; gap:14px; }
-.dot { width:18px; height:18px; border-radius:50%; background:#D4FF3A; box-shadow:0 0 24px #D4FF3A; }
-.count { font-family:'DejaVu Sans Mono', monospace; letter-spacing:0; font-weight:400; }
-.foot { position:absolute; left:88px; right:88px; bottom:64px; display:flex; justify-content:space-between; font-size:26px; color:#7E87AD; }
-.foot b { color:#D4FF3A; font-weight:700; }
-h1 { font-family:'Poppins','Noto Color Emoji'; font-weight:800; line-height:1.04; letter-spacing:-.02em; }
-.kicker { display:inline-block; font-weight:700; font-size:26px; letter-spacing:.18em; color:#0A0E1F; background:#D4FF3A; padding:10px 20px; border-radius:8px; }
-.cover .mid { flex:1; display:flex; flex-direction:column; justify-content:center; gap:44px; }
-.cover h1 { font-size:116px; }
-h1 em { font-style:normal; color:#D4FF3A; }
-.cover .sub { font-size:42px; color:#C8CEE6; font-weight:500; }
-.tip .mid, .tool .mid { flex:1; display:flex; flex-direction:column; justify-content:center; gap:34px; }
-.num { font-family:'Poppins'; font-weight:800; font-size:150px; line-height:1; color:transparent; -webkit-text-stroke:3px #8B7CFF; }
-.tip h1, .tool h1 { font-size:80px; }
-.body { font-size:42px; line-height:1.38; color:#D3D8EE; }
-.prompt { margin-top:14px; background:rgba(255,255,255,.06); border:2px solid rgba(212,255,58,.55); border-radius:24px; padding:34px 36px 36px; }
-.prompt .lbl { font-weight:700; font-size:24px; letter-spacing:.16em; color:#D4FF3A; margin-bottom:16px; }
-.prompt .txt { font-family:'DejaVu Sans Mono', monospace; font-size:33px; line-height:1.45; color:#F4F6FB; }
-.best { display:inline-block; align-self:flex-start; font-weight:700; font-size:30px; color:#0A0E1F; background:#8B7CFF; padding:10px 22px; border-radius:999px; }
-.cta .mid { flex:1; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; gap:40px; }
-.cta h1 { font-size:100px; }
-.cta .sub { font-size:40px; color:#C8CEE6; line-height:1.35; }
-.follow { display:flex; align-items:center; gap:22px; margin-top:20px; background:#D4FF3A; color:#0A0E1F; border-radius:22px; padding:26px 34px; font-weight:800; font-size:40px; font-family:'Poppins'; }
-.icons { display:flex; gap:28px; font-size:30px; color:#9AA3C7; font-weight:700; }
+Usage: python3 scripts/render_carousels.py <post id> [<post id> ...]   (no id = every post in the file)
+Prints OVERFLOW when a slide has too much text: shorten that slide.
 """
-
-def esc(s):
-    return html.escape(s)
-
-def emph(title):
-    # highlight last word(s) of the title in the accent colour
-    words = title.split(" ")
-    if len(words) < 3:
-        return esc(title)
-    k = 2 if len(words) > 5 else 1
-    return esc(" ".join(words[:-k])) + " <em>" + esc(" ".join(words[-k:])) + "</em>"
-
-def slide_html(s, i, total):
-    top = f'<div class="top"><div class="brand"><div class="dot"></div>AI EVERYTHING</div><div class="count">{i:02d}/{total:02d}</div></div>'
-    foot = f'<div class="foot"><span>{HANDLE}</span><span>{"Swipe <b>→</b>" if i < total else "<b>Save</b> · Share · Follow"}</span></div>'
-    t = s["type"]
-    if t == "cover":
-        mid = f'<div class="mid"><div><span class="kicker">{esc(s["kicker"])}</span></div><h1>{emph(s["title"])}</h1><div class="sub">{esc(s["sub"])}</div></div>'
-    elif t == "tip":
-        p = f'<div class="prompt"><div class="lbl">TRY THIS PROMPT</div><div class="txt">{esc(s["prompt"])}</div></div>' if s.get("prompt") else ""
-        mid = f'<div class="mid"><div class="num">{s["n"]}</div><h1>{esc(s["title"])}</h1><div class="body">{esc(s["body"])}</div>{p}</div>'
-    elif t == "tool":
-        mid = f'<div class="mid"><div class="num">{s["n"]}</div><h1>{esc(s["title"])}</h1><span class="best">Best for: {esc(s["best"])}</span><div class="body">{esc(s["body"])}</div></div>'
-    elif t == "cta":
-        mid = (f'<div class="mid"><h1>{emph(s["title"])}</h1><div class="sub">{esc(s["sub"])}</div>'
-               f'<div class="follow">Follow {HANDLE}</div>'
-               '</div>')
-    else:
-        raise ValueError(t)
-    return f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body class="{t}"><div class="grid"></div><div class="frame">{top}{mid}</div>{foot}</body></html>'
-
-def main(only=None):
-    data = json.loads((ROOT / "content" / "carousels.json").read_text())
-    with sync_playwright() as p:
-        b = p.chromium.launch()
-        pg = b.new_page(viewport={"width": 1080, "height": 1350})
-        for c in data:
-            if only and c["id"] != only:
-                continue
-            d = OUT / c["id"]; d.mkdir(parents=True, exist_ok=True)
-            n = len(c["slides"])
-            for i, s in enumerate(c["slides"], 1):
-                pg.set_content(slide_html(s, i, n), wait_until="networkidle")
-                # overflow guard: content must fit inside the frame
-                over = pg.evaluate("() => { const f=document.querySelector('.frame'); return f.scrollHeight > f.clientHeight + 1; }")
-                if over:
-                    print(f"WARNING overflow: {c['id']} slide {i}", file=sys.stderr)
-                png = d / f"{i:02d}.png"
-                pg.screenshot(path=str(png))
-                Image.open(png).convert("RGB").save(d / f"{i:02d}.jpg", "JPEG", quality=92, optimize=True)
-                png.unlink()
-            print("rendered", c["id"], n, "slides")
-        b.close()
-
-if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else None)
+import sys, json
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from look import *
+ROOT=Path(__file__).resolve().parent.parent
+W,H=1080,1350; L=80; MW=W-2*L
+def paste(im,l,x,y): im.alpha_composite(l,(int(x),int(y)))
+def frame(c,style,i,n,seed):
+    im=bg(W,H,c,style,seed); brand(im,c,64,L)
+    p=pill(f'{i}/{n}',28,mix(c,WHITE,.45) if ink(c)==INK else WHITE,pad=(24,13)); paste(im,p,W-L-p.width,64)
+    return im
+def foot(im,c,style,last):
+    y=H-64-64
+    if style=='check': h=pill('@aieverything2027',28,INK,pad=(24,13),w=700); paste(im,h,L,y)
+    else: dt(ImageDraw.Draw(im),L,y+42,'@aieverything2027','dm',30,ink(c),700)
+    if not last:
+        b=pill('Swipe  →',30,INK if ink(c)==INK or style=='check' else WHITE,pad=(30,14)); paste(im,b,W-L-b.width,y-2)
+def fit(s,mx,mn,k,hl):
+    for z in range(mx,mn-1,-2):
+        if font('pop',z).getlength(s)<=MW+6: break
+    else: z=mx
+    return title_block(s,z,MW+10,k,hl)
+def render(post,index):
+    cid=post['id']; sl=post['slides']; n=len(sl); d=ROOT/'out'/'carousels'/cid; d.mkdir(parents=True,exist_ok=True); style,pal=theme(post,index)
+    for i,s in enumerate(sl,1):
+        c=pal[(i-1)%len(pal)]
+        if i==n and c==pal[0]: c=pal[2]
+        k=ink(c); im=frame(c,style,i,n,i); hl=HL if cr(HL,c)>1.5 else WHITE; em=s.get('emoji') or print('no emoji set:',cid,'slide',i) or 'sparkles'
+        if s['type']=='cover':
+            e=emoji(em,540 if len(marked(s['title']))<34 else 470,-8,14); paste(im,e,W-e.width-50,130 if style!='check' else 110)
+            kp=shadowed(pill(s['kicker'],32,hl,pad=(28,14),border=INK),7)
+            ti=title_block(marked(s['title']),112,MW+10,k,hl); su=text_block(fix(s['sub']),'dm',46,MW,k,1.3,700)
+            y=H-(170 if style!='check' else 200)-su.height-26-ti.height-24-kp.height; paste(im,kp,L,y); y+=kp.height+20; paste(im,ti,L-15,y); y+=ti.height+14; paste(im,su,L,y)
+        elif s['type'] in ('tip','tool'):
+            pr=s.get('prompt'); body=s['body'] if s['type']=='tip' else 'Best for: '+s['best']+'. '+s['body']
+            e=emoji(em,285,[-8,7][i%2],12)
+            num=Image.new('RGBA',(150,150)); num.alpha_composite(rr((150,150),75,hl,INK,6)); ImageDraw.Draw(num).text((75,104),str(int(s['n'])),font=font('pop',84),fill=INK,anchor='ms'); num=shadowed(num,9)
+            ti=fit(fix(s['title']),86,72,k,hl); bo=text_block(fix(body),'dm',48,MW,k,1.3,600); card=None
+            if pr:
+                tx=text_block(fix(pr),'dm',48,MW-96,INK,1.34,600); card=shadowed(rr((MW,tx.height+110),40,WHITE,INK,6),14); card.alpha_composite(tx,(46,66))
+                lab=pill('TRY THIS PROMPT',28,c if cr(c,WHITE)>1.4 else INK,pad=(24,11),border=INK)
+                box=Image.new('RGBA',(card.width,card.height+28)); box.alpha_composite(card,(0,28)); box.alpha_composite(lab,(40,0)); card=box
+            top=max(e.height,num.height); hgt=top+10+ti.height+8+bo.height+(44+card.height if card else 0); bt=(215 if style=='check' else 165); y=140+max(0,(H-140-bt-hgt)//2)
+            paste(im,e,W-L-e.width+10,y); paste(im,num,L,y+top-num.height-6); y+=top+10; paste(im,ti,L-12,y); y+=ti.height+8; paste(im,bo,L,y); y+=bo.height+44
+            if card: paste(im,card,L,y); y+=card.height
+            if y>H-bt+15: print('OVERFLOW',cid,i,y)
+        else:
+            e=emoji(em,300,-6,13); ti=title_block(marked(s['title']),100,MW+10,k,hl); su=text_block(fix(s['sub']),'dm',46,MW,k,1.3,600)
+            bt=button(CTA[0],58,HL,pad=(54,36)); un=text_block(CTA[2],'dm',38,MW,k,1.3,600); ad=pill(CTA[1],46,WHITE,pad=(34,14),border=INK)
+            hgt=e.height+ti.height+su.height+bt.height+ad.height+un.height+62; y=125+max(0,(H-125-(205 if style=='check' else 160)-hgt)//2)
+            paste(im,e,W-L-e.width,y); y+=e.height-20; paste(im,ti,L-14,y); y+=ti.height+6; paste(im,su,L,y); y+=su.height+38; paste(im,bt,L,y); y+=bt.height+26; paste(im,ad,L,y); y+=ad.height+12; paste(im,un,L,y); y+=un.height
+            if y>H-(195 if style=='check' else 150): print('OVERFLOW',cid,i,y)
+        foot(im,c,style,i==n); im.convert('RGB').save(d/f'{i:02d}.jpg','JPEG',quality=92,optimize=True)
+    print('rendered',cid,n,'slides')
+if __name__=='__main__':
+    data=json.loads((ROOT/'content'/'carousels.json').read_text()); only=sys.argv[1:]
+    for o in only: assert any(p['id']==o for p in data),f'no post {o}'
+    for index,post in enumerate(data):
+        if not only or post['id'] in only: render(post,index)
