@@ -5,6 +5,7 @@
 - Run from a folder containing `content/`, `scripts/`; output goes to `out/`.
 - Reel `hook` scenes accept optional `"tag"` (pill above the title, visible from frame 0) and `"tag_bad": true` (red pill). Reel covers are the frame at 1.5s.
 - `content/weekNN.json` holds each week's slots and captions.
+- From 2027 the week files are named `content/weekYYYY-WW.json` (e.g. `week2027-01.json`) so ISO week numbers don't clash with earlier years. Reels with Hindi text need the Noto Sans Devanagari font installed (from github.com/google/fonts).
 
 ## queue.json statuses
 `pending_approval` → `approved` (only Arun can approve, in chat) → `posted` / `failed`.

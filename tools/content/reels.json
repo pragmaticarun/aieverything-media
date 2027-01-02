@@ -589,5 +589,148 @@
         "title": "Send this to someone who <em>hates long answers.</em>"
       }
     ]
+  },
+  {
+    "id": "r13-how-sure",
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.0,
+        "tag": "⚠️ BEFORE YOU TRUST IT",
+        "tag_bad": true,
+        "title": "AI sounds sure. <em>It can still be wrong.</em>"
+      },
+      {
+        "type": "chat",
+        "dur": 5.6,
+        "label": "Add this after any answer",
+        "user": "Which parts of your answer are you least sure about? What should I double-check?",
+        "ai": [
+          "• Train timings can change",
+          "• Check the ticket price on the official site",
+          "• The route itself is reliable"
+        ],
+        "note": "Example answer"
+      },
+      {
+        "type": "step",
+        "dur": 2.6,
+        "n": "1",
+        "title": "Check those parts",
+        "sub": "On the official site or the original document."
+      },
+      {
+        "type": "step",
+        "dur": 2.6,
+        "n": "2",
+        "title": "Ask where to check",
+        "sub": "“Where can I check this myself?”"
+      },
+      {
+        "type": "big",
+        "dur": 2.8,
+        "title": "The more it matters, <em>the more you check.</em>",
+        "sub": "Money, health, legal, dates."
+      },
+      {
+        "type": "cta",
+        "dur": 2.4,
+        "title": "Send this to someone who <em>trusts AI too much.</em>"
+      }
+    ]
+  },
+  {
+    "id": "r14-practise-first",
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.0,
+        "tag": "🎭 PRACTISE FIRST",
+        "title": "Dreading a tough talk? <em>Rehearse it with AI.</em>"
+      },
+      {
+        "type": "chat",
+        "dur": 6.0,
+        "label": "Try this",
+        "user": "Pretend to be my landlord. I'll ask for my deposit back. Push back a little, then give me feedback.",
+        "ai": [
+          "🏠 “There's some damage",
+          "to the walls, you know…”",
+          "Your turn. What do you say?"
+        ],
+        "note": "Example chat"
+      },
+      {
+        "type": "step",
+        "dur": 2.4,
+        "n": "1",
+        "title": "Reply like it's real",
+        "sub": "Type it, or just say it out loud."
+      },
+      {
+        "type": "step",
+        "dur": 2.6,
+        "n": "2",
+        "title": "Ask for feedback",
+        "sub": "“What did I do well? What should I say differently?”"
+      },
+      {
+        "type": "big",
+        "dur": 2.6,
+        "title": "Works for a <em>raise, refund, interview or apology.</em>"
+      },
+      {
+        "type": "cta",
+        "dur": 2.4,
+        "title": "Save this for your <em>next hard conversation.</em>"
+      }
+    ]
+  },
+  {
+    "id": "r15-your-language",
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.0,
+        "tag": "🗣️ SHARE WITH FAMILY",
+        "title": "AI speaks <em>your language.</em>"
+      },
+      {
+        "type": "chat",
+        "dur": 5.8,
+        "label": "Ask for simple words",
+        "user": "Translate into simple Hindi for my grandmother: “We'll visit on Sunday at 11. Don't cook, we'll bring lunch.”",
+        "ai": [
+          "“हम रविवार को 11 बजे आएँगे।",
+          "खाना मत बनाना,",
+          "हम लंच लेकर आएँगे।”"
+        ],
+        "note": "Example answer"
+      },
+      {
+        "type": "step",
+        "dur": 2.6,
+        "n": "1",
+        "title": "Ask in any language",
+        "sub": "Hindi, Tamil, Bengali and many more."
+      },
+      {
+        "type": "step",
+        "dur": 2.4,
+        "n": "2",
+        "title": "Ask for easy words",
+        "sub": "“Use simple, everyday words.”"
+      },
+      {
+        "type": "big",
+        "dur": 2.8,
+        "title": "Important message? <em>Check it with a fluent speaker.</em>"
+      },
+      {
+        "type": "cta",
+        "dur": 2.4,
+        "title": "Send this to someone who <em>loves their language.</em>"
+      }
+    ]
   }
 ]
