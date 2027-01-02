@@ -1071,8 +1071,9 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2027-w01/c17-say-no-nicely/08.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2027-w01/c17-say-no-nicely/09.jpg"
     ],
-    "status": "pending_approval",
-    "is_ai_generated": false
+    "status": "approved",
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2027-01-02 (\"Approve week 1\")"
   },
   {
     "slot": "2027-01-05T19:30:00+05:30",
@@ -1083,12 +1084,13 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2027-w01/r13-how-sure/reel.mp4"
     ],
     "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2027-w01/r13-how-sure/cover.jpg",
-    "status": "pending_approval",
+    "status": "approved",
     "media_pages": [
       "https://pragmaticarun.github.io/aieverything-media/2027-w01/r13-how-sure/reel.mp4"
     ],
     "thumb_offset_ms": 1500,
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2027-01-02 (\"Approve week 1\")"
   },
   {
     "slot": "2027-01-06T19:30:00+05:30",
@@ -1105,8 +1107,9 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2027-w01/c18-check-before-forward/07.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2027-w01/c18-check-before-forward/08.jpg"
     ],
-    "status": "pending_approval",
-    "is_ai_generated": false
+    "status": "approved",
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2027-01-02 (\"Approve week 1\")"
   },
   {
     "slot": "2027-01-07T19:30:00+05:30",
@@ -1117,12 +1120,13 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2027-w01/r14-practise-first/reel.mp4"
     ],
     "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2027-w01/r14-practise-first/cover.jpg",
-    "status": "pending_approval",
+    "status": "approved",
     "media_pages": [
       "https://pragmaticarun.github.io/aieverything-media/2027-w01/r14-practise-first/reel.mp4"
     ],
     "thumb_offset_ms": 1500,
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2027-01-02 (\"Approve week 1\")"
   },
   {
     "slot": "2027-01-08T19:30:00+05:30",
@@ -1140,8 +1144,9 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2027-w01/c19-trip-planner/08.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2027-w01/c19-trip-planner/09.jpg"
     ],
-    "status": "pending_approval",
-    "is_ai_generated": false
+    "status": "approved",
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2027-01-02 (\"Approve week 1\")"
   },
   {
     "slot": "2027-01-09T19:30:00+05:30",
@@ -1152,12 +1157,13 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2027-w01/r15-your-language/reel.mp4"
     ],
     "cover": "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2027-w01/r15-your-language/cover.jpg",
-    "status": "pending_approval",
+    "status": "approved",
     "media_pages": [
       "https://pragmaticarun.github.io/aieverything-media/2027-w01/r15-your-language/reel.mp4"
     ],
     "thumb_offset_ms": 1500,
-    "is_ai_generated": false
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2027-01-02 (\"Approve week 1\")"
   },
   {
     "slot": "2027-01-10T19:30:00+05:30",
@@ -1174,7 +1180,8 @@
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2027-w01/c20-week-of-dinners/07.jpg",
       "https://raw.githubusercontent.com/pragmaticarun/aieverything-media/main/2027-w01/c20-week-of-dinners/08.jpg"
     ],
-    "status": "pending_approval",
-    "is_ai_generated": false
+    "status": "approved",
+    "is_ai_generated": false,
+    "approved": "Approved by Arun in chat on 2027-01-02 (\"Approve week 1\")"
   }
 ]
