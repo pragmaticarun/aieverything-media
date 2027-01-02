@@ -167,6 +167,6 @@ def bg(W,H,c,style,seed=0):
             for j in range(2): d.rectangle((i*st,y0+j*st,(i+1)*st,y0+(j+1)*st),fill=WHITE if (i+j)%2 else mix(c,INK,.15))
         r=w*.34; d.ellipse((w*.86-r,h*.14-r,w*.86+r,h*.14+r),fill=lt); r=w*.25; d.ellipse((w*.86-r,h*.14-r,w*.86+r,h*.14+r),fill=mix(c,WHITE,.38))
     return im.resize((W,H),Image.LANCZOS).convert('RGBA')
-def brand(im,c,top,left):
-    b0=pill('AI EVERYTHING',28,INK if ink(c)==INK else WHITE,pad=(26,13)); b=rr((b0.width+26,b0.height),b0.height//2,INK if ink(c)==INK else WHITE); b.alpha_composite(b0,(26,0)); d=ImageDraw.Draw(b); y=b.height//2; d.ellipse((22,y-8,38,y+8),fill='#D4FF3A' if ink(c)==INK else '#FF3D81'); im.alpha_composite(b,(left,top)); return b
+def brand(im,c,top,left,text='AI EVERYTHING'):
+    b0=pill(text,28,INK if ink(c)==INK else WHITE,pad=(26,13)); b=rr((b0.width+26,b0.height),b0.height//2,INK if ink(c)==INK else WHITE); b.alpha_composite(b0,(26,0)); d=ImageDraw.Draw(b); y=b.height//2; d.ellipse((22,y-8,38,y+8),fill='#D4FF3A' if ink(c)==INK else '#FF3D81'); im.alpha_composite(b,(left,top)); return b
 CTA=('Start learning free','ai-everything.org','First module free, no card needed')

@@ -15,6 +15,7 @@ The look since 2 Jan 2027, chosen by Arun for every week: bright colors, a diffe
 - `"emoji"` on every slide and every scene: a name from `assets/emoji.json`, or a code such as `1f355`. Pick one that shows what the slide is about, and don't repeat one within a post.
 - Titles of `cover`, `cta`, `hook` and `big`: put `*stars*` around the words to highlight.
 - The last slide (`cta`) and last scene (`cta`) draw the button, the address and "First module free, no card needed" by themselves. Write only the title, and for slides a one-line `sub` of up to about 45 characters. Ask people to send it to a named kind of person, or to save it. Every Reel asks people to send it.
+- For a series, `"series"` on the post replaces "AI EVERYTHING" at the top (for example `INSIDE AN AI AGENT · PART 7 OF 9`). A `tip` slide with a `kicker` in place of `n` shows that label in place of the number, and `label` renames "TRY THIS PROMPT". A last slide of type `recap` lists `items` above the button. See ia7 to ia9.
 - Text takes no emoji on slides: put them in the caption.
 - The seven posts of week 2027-01 (c17 to c20, r13 to r15) are the examples to follow.
 
